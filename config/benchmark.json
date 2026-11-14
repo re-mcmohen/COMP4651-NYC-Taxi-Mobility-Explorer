@@ -1,0 +1,11 @@
+{
+  "fractions": [0.033, 0.165, 0.33],
+  "etl_repeats": 3,
+  "warmups": 3,
+  "query_repeats": 20,
+  "order_seed": 4651,
+  "float_rel_tolerance": 1e-9,
+  "float_abs_tolerance": 1e-6,
+  "fixed_zone": 161,
+  "spatial_radii_m": [500, 2000, 5000]
+}

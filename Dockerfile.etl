@@ -1,0 +1,11 @@
+FROM python:3.13.7-slim-bookworm@sha256:adafcc17694d715c905b4c7bebd96907a1fd5cf183395f0ebc4d3428bd22d92d
+WORKDIR /project
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/project JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+RUN apt-get update && apt-get install -y --no-install-recommends openjdk-17-jre-headless && rm -rf /var/lib/apt/lists/*
+COPY requirements-app.txt requirements-etl.txt ./
+RUN pip install --no-cache-dir -r requirements-etl.txt
+RUN mkdir -p /opt/taxi-jars && python -c "import urllib.request,hashlib,pathlib; p=pathlib.Path('/opt/taxi-jars/postgresql-42.7.8.jar'); urllib.request.urlretrieve('https://repo.maven.apache.org/maven2/org/postgresql/postgresql/42.7.8/postgresql-42.7.8.jar',p); assert hashlib.sha256(p.read_bytes()).hexdigest()=='2a32a9dcbc42d67a50ad3a0de5efd102c8d2be46720045f2cbd6689f160ab7c7'"
+COPY . .
+RUN cp scripts/container_entrypoint.sh /usr/local/bin/taxi-entrypoint && chmod +x /usr/local/bin/taxi-entrypoint
+ENTRYPOINT ["taxi-entrypoint"]
+CMD ["python","-m","etl.run_pipeline"]

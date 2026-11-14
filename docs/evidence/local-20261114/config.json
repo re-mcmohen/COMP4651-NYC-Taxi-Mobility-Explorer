@@ -1,0 +1,74 @@
+{
+  "config": {
+    "fractions": [
+      0.033,
+      0.165,
+      0.33
+    ],
+    "etl_repeats": 3,
+    "warmups": 3,
+    "query_repeats": 20,
+    "order_seed": 4651,
+    "float_rel_tolerance": 1e-09,
+    "float_abs_tolerance": 1e-06,
+    "fixed_zone": 161,
+    "spatial_radii_m": [
+      500,
+      2000,
+      5000
+    ]
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "logical_cpus": 24,
+    "memory_bytes": 33752997888,
+    "spark_master": "local[2]",
+    "cache": "database-warm",
+    "etl_timing": "Spark startup separate; clean_aggregate includes input scan, hash sample, quality and materialization; JDBC and publish separate",
+    "query_timing": "same connection, execute + fetchall, randomized alternating pair, equality checked before timing",
+    "database_versions": {
+      "postgres": "PostgreSQL 17.7 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit",
+      "postgis": "POSTGIS=\"3.6.2 3.6.2\" [EXTENSION] PGSQL=\"170\" GEOS=\"3.14.1dev-CAPI-1.20.4\" PROJ=\"8.2.1 NETWORK_ENABLED=OFF URL_ENDPOINT= USER_WRITABLE_DIRECTORY=./.cache\\proj\" (compiled against PROJ 8.2.1) LIBXML=\"2.12.5\" LIBJSON=\"0.12\" LIBPROTOBUF=\"1.2.1\" WAGYU=\"0.5.0 (Internal)\""
+    },
+    "resources": {
+      "SPARK_DRIVER_MEMORY": "2g",
+      "SPARK_SHUFFLE_PARTITIONS": "4",
+      "JDBC_PARTITIONS": "2"
+    },
+    "package_versions": {
+      "pyspark": "4.0.1",
+      "pyarrow": "21.0.0",
+      "psycopg": "3.2.12",
+      "pandas": "2.3.3",
+      "streamlit": "1.51.0"
+    },
+    "java_version": "openjdk version \"17.0.17\" 2025-10-21\nOpenJDK Runtime Environment Temurin-17.0.17+10 (build 17.0.17+10)\nOpenJDK 64-Bit Server VM Temurin-17.0.17+10 (build 17.0.17+10, mixed mode, sharing)",
+    "code_sha256": {
+      "taxi/__init__.py": "392b27203d4be9cc89ea9d0e20ee618ec687ddf0b09da49073c0624a1fcc2837",
+      "taxi/db.py": "d4a849193ec20762c3806d23934b6303b090d12e2f36a098b6829bb6de012c2a",
+      "taxi/queries.py": "a6abdf847f0360bf13e4d7c50022c833970abab4a659a3fe9f1eeeebea9d2d55",
+      "taxi/settings.py": "828f468a143d2cc4ea67f0cabbb5ad216eb2f872cce6652f7ebb0c7ce28117d1",
+      "taxi/windows_paths.py": "f8b4789749d0fc8772645873cd59523ef2bc89ecc6682b69bd4af0a7e20277a5",
+      "etl/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "etl/aggregate_trips.py": "06fd254f248517de4af02fac5c403e755f2a953fd05b041ba6e1a45e373b9048",
+      "etl/clean_trips.py": "dc6164ff180c543db2ee99315db55e6cb04da5c7284781966c64290c5b146f1d",
+      "etl/run_pipeline.py": "6df9815f02ecc728a7bb82ec26eb10d6d9547b3399f778a0234a89e772f9fbcd",
+      "benchmarks/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "benchmarks/plot_results.py": "fc4b518e7b79666dbf4c9e790133d9cdba6d60afe9ad1c05ce32343966000323",
+      "benchmarks/run_all.py": "54840b19cbf73aa6b45272cff9adca9647ef87001e908e04ec89e99a7c4a0faf",
+      "benchmarks/run_queries.py": "c093dfa9234bc55aead7cf310e5070221d69aeb93e92e57673d17460efa20938",
+      "scripts/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "scripts/bootstrap_windows.py": "c5ffd27a6bfd65837c4c3d1f3658efe428b178b8494d4afa8b67bcd9f8f71e32",
+      "scripts/download_data.py": "7b9cdfb55d9292bd51da3e2a6393e83920400b64e6e9b43376330001dd5b4ed8",
+      "scripts/import_zones.py": "6e9c6432e5eedb9ab3f364f6718b17be0d2f260a88dbf14c3bfc6188a1ecbe1c",
+      "scripts/local_services.py": "7672834f1ce7678bb6b7de1a66e60e2accd5eea1f1d2ef236fba3fdda53c9b92",
+      "scripts/prepare_samples.py": "a76371a6acddf8e84463f198f4c2e30adc8c79c1d195982c24bd6e8f139782d9",
+      "db/init/001_schema.sql": "2a63ab9d6c010c53fc4497209e711fcfcd236dfaadd789f3d6a7127d87d0c78b",
+      "config/benchmark.json": "48cca04fdfaf5a25de1c193ff722bdfb0daedd7b2cba1a644d55572c788d9a84",
+      "config/project.json": "c975232eeb2aa161d35c55a989a9c33b4d6d5c3c9ca62ad09d2ccda9625d43c9"
+    },
+    "measurement_notes": "Dashboard stopped; no concurrent project ETL/tests/browser requests. Shared workstation and OS background activity are uncontrolled. Three serial repetitions, prepared nested physical input files."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "original_run": "20261114T101820Z",
+  "original_file_sha256": {
+    "etl_runs.csv": "5f22c20b21a2e5c52a0109c547e931dbe97d1aba19b8e99c90c2b4e087cd8f9f",
+    "query_runs.csv": "b09cd5a71654b9e951faf8c2a19cda47c1a2a83489e0592a3e6f5da6d7f461ab",
+    "summary.md": "a5a4c6ad8d7f8ea3921981099a71a3d5e96536128dbd540843229e515c349246",
+    "spatial_checks.json": "1a02fafab94a05d8872f54de8e18b9f495d3a74b6ef825361113928ba0fca9d6",
+    "config.json": "2021eb678f022db43ddaac6c9ac7fe3a9f9fba964245d60b0d3a8f1415147bac",
+    "dataset.json": "115a241475c17c990a49c217f1d735c3653e82cd1a65fcb8094ad572216b25bf",
+    "figures/etl_scaling.png": "a9e8509856ccb3184aaf151cd8d380dc71dabced5235c4558e3a9d36c37c89d9",
+    "figures/query_latency.png": "9f90cf68e06f2f9d48758572c204e65681e5298e77bb0b0a58a798b1000b98e7"
+  },
+  "normalization": "Only config.json and dataset.json replace the local Z: project alias with relative project paths; numeric results and other files are unchanged."
+}

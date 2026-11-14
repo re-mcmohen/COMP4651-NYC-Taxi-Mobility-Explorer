@@ -1,0 +1,8 @@
+{
+  "month": "2024-01",
+  "sample_seed": 4651,
+  "sample_modulus": 1000000,
+  "required_columns": ["tpep_pickup_datetime", "tpep_dropoff_datetime", "PULocationID", "DOLocationID", "trip_distance", "fare_amount"],
+  "timezone": "America/New_York",
+  "jdbc_batch_size": 10000
+}

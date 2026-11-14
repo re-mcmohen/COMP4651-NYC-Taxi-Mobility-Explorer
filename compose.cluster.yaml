@@ -1,0 +1,9 @@
+# Overlay: the ETL driver is a named service reachable from the worker containers.
+services:
+  etl:
+    hostname: etl
+    environment:
+      SPARK_MASTER: spark://spark-master:7077
+      SPARK_DRIVER_HOST: etl
+      SPARK_DRIVER_BIND_ADDRESS: 0.0.0.0
+      SPARK_LOCAL_IP: 0.0.0.0

@@ -1,0 +1,11 @@
+{
+  "source_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+  "seed": 4651,
+  "fraction": 0.165,
+  "rows": 489138,
+  "rule": "pmod(xxhash64(original required fields,seed),1000000)<floor(fraction*1000000)",
+  "parquet_sha256": {
+    "trips/part-00000-725126d0-4b19-4ce7-94c8-4f85d2d5a2f0-c000.snappy.parquet": "877cae206301a26b6463587213d08db74cde12696176a315c50921fa7f548ec2",
+    "trips/part-00001-725126d0-4b19-4ce7-94c8-4f85d2d5a2f0-c000.snappy.parquet": "d52b7ce08fbcbe7377414896df88903efc8ed3368534cc4462443d5032c36541"
+  }
+}

@@ -1,0 +1,82 @@
+name: nyc-taxi-explorer
+x-common: &common
+  working_dir: /project
+  env_file: .env
+  volumes:
+    - .:/project
+  environment: &environment
+    PGHOST: db
+    PGPORT: 5432
+    PYTHONPATH: /project
+    PYTHONUTF8: '1'
+    SPARK_MASTER: local[2]
+    SPARK_DRIVER_MEMORY: 2g
+    SPARK_SHUFFLE_PARTITIONS: 4
+    JDBC_PARTITIONS: 2
+    JAVA_TOOL_OPTIONS: -Djava.io.tmpdir=/project/.runtime/tmp
+services:
+  db:
+    image: postgis/postgis:17-3.6@sha256:1ac10b2551ba84ae05db8e7da477afcd0a3fede99bcb7705da2ee157390cb095
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-taxi}
+      POSTGRES_USER: ${PGUSER:-taxi}
+      POSTGRES_PASSWORD: ${PGPASSWORD:?Set PGPASSWORD in .env}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - '127.0.0.1:55432:5432'
+    volumes:
+      - ./data/postgres-docker:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ['CMD-SHELL','pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+  app:
+    <<: *common
+    build:
+      context: .
+      dockerfile: Dockerfile.app
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ['127.0.0.1:8501:8501']
+    restart: unless-stopped
+  etl:
+    <<: *common
+    build:
+      context: .
+      dockerfile: Dockerfile.etl
+    profiles: ['tools']
+    depends_on:
+      db: {condition: service_healthy}
+  spark-master:
+    <<: *common
+    build:
+      context: .
+      dockerfile: Dockerfile.etl
+    profiles: ['cluster']
+    command: ['bash','-c','exec /usr/local/lib/python3.13/site-packages/pyspark/bin/spark-class org.apache.spark.deploy.master.Master --host spark-master --port 7077 --webui-port 8080']
+    ports: ['127.0.0.1:8080:8080']
+  spark-worker-a:
+    <<: *common
+    build:
+      context: .
+      dockerfile: Dockerfile.etl
+    profiles: ['cluster']
+    environment:
+      <<: *environment
+      SPARK_LOCAL_DIRS: /project/data/spark/worker-a/tmp
+    depends_on: [spark-master]
+    command: ['bash','-c','exec /usr/local/lib/python3.13/site-packages/pyspark/bin/spark-class org.apache.spark.deploy.worker.Worker --host spark-worker-a --cores 2 --memory 2g --work-dir /project/data/spark/worker-a spark://spark-master:7077']
+  spark-worker-b:
+    <<: *common
+    build:
+      context: .
+      dockerfile: Dockerfile.etl
+    profiles: ['cluster']
+    environment:
+      <<: *environment
+      SPARK_LOCAL_DIRS: /project/data/spark/worker-b/tmp
+    depends_on: [spark-master]
+    command: ['bash','-c','exec /usr/local/lib/python3.13/site-packages/pyspark/bin/spark-class org.apache.spark.deploy.worker.Worker --host spark-worker-b --cores 2 --memory 2g --work-dir /project/data/spark/worker-b spark://spark-master:7077']

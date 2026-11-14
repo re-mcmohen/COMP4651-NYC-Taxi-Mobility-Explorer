@@ -1,0 +1,58 @@
+{
+  "dataset_id": "yellow-2024-01-s330000",
+  "run_id": "017e023e-f636-4df1-844a-ec8773614ff5",
+  "published_at": "2026-11-14 18:21:13.065215+08:00",
+  "config": {
+    "month": "2024-01",
+    "fraction": 1,
+    "sampling": "pmod(xxhash64(required original fields,seed),modulus)<floor(fraction*modulus)",
+    "timezone": "America/New_York",
+    "input_uri": "./data\\sample\\s330000\\trips",
+    "dataset_id": "yellow-2024-01-s330000",
+    "output_uri": "file:./data/processed/yellow-2024-01-s330000/017e023e-f636-4df1-844a-ec8773614ff5",
+    "sample_seed": 4651,
+    "spark_master": "local[2]",
+    "spark_version": "4.0.1",
+    "sample_modulus": 1000000,
+    "jdbc_batch_size": 10000,
+    "jdbc_partitions": 2,
+    "sample_manifest": {
+      "rows": 978281,
+      "rule": "pmod(xxhash64(original required fields,seed),1000000)<floor(fraction*1000000)",
+      "seed": 4651,
+      "fraction": 0.33,
+      "source_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "parquet_sha256": {
+        "trips/part-00000-9727b2bd-b16a-441f-ba2a-7094f166ae0c-c000.snappy.parquet": "2ab9303c6b4e5c7b1c69d27b68a29f4418e75fa8e0027755d777ff78443414f7",
+        "trips/part-00001-9727b2bd-b16a-441f-ba2a-7094f166ae0c-c000.snappy.parquet": "bae8945e704abfa7294e96f462c1842cf3f8bbc92189d245b015511e32c2f83a"
+      }
+    },
+    "required_columns": [
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "PULocationID",
+      "DOLocationID",
+      "trip_distance",
+      "fare_amount"
+    ],
+    "shuffle_partitions": 4,
+    "timestamp_semantics": "New York wall-clock TIMESTAMP_NTZ; January has no DST transition"
+  },
+  "quality": {
+    "input": 978281,
+    "accepted": 947427,
+    "rejected": 30854,
+    "invalid_fare": 11224,
+    "outside_month": 4,
+    "aggregate_rows": 53318,
+    "invalid_distance": 19333,
+    "invalid_duration": 293
+  },
+  "clean_count": 947427,
+  "date_start": "2024-01-01",
+  "date_end": "2024-02-01",
+  "storage_all_datasets": {
+    "detail_bytes": 1011195904,
+    "aggregate_bytes": 67018752
+  }
+}
