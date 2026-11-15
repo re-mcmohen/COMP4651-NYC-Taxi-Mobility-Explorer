@@ -2,6 +2,9 @@
 .runtime/
 .cache/
 .env
+*.pem
+*.ppk
+cloud-code.tar.gz
 .env.*
 !.env.example
 .streamlit/secrets.toml

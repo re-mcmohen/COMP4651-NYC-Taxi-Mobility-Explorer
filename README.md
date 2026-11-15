@@ -2,7 +2,7 @@
 
 纽约出租车出行探索平台 | COMP4651 Group Project | Wide Project / W2
 
-> 当前状态：本地 Spark → PostGIS → Streamlit 已实现并通过真实数据验证。已处理 2024-01 全月 2,964,624 条输入，保留 2,870,059 条有效行程、73,902 条小时/区域聚合；地图、趋势、比较、附近查询与实验入口已实现。EC2 和分布式配置已准备，尚未在云端实测。
+> 当前状态：本地与三台真实 EC2 的 Spark → PostGIS → Streamlit 均已验证。全月输入 2,964,624 条，有效 2,870,059 条、小时/区域聚合 73,902 条；完成单/双 worker 各三次正式测量及 240 条云端查询测量。结果和 PPT 素材见 [AWS 实验结果](docs/AWS_EXPERIMENT_RESULTS.md)。
 >
 > **从这里运行：[本地运行手册](docs/runbook.md)**。当前电脑执行 `.\scripts\taxi.ps1 start`，然后打开 [应用](http://127.0.0.1:8501)。所有数据、数据库、独立依赖环境和运行产物均保存在本项目内。团队使用[私有 GitHub 仓库](https://github.com/re-mcmohen/COMP4651-NYC-Taxi-Mobility-Explorer)，默认分支为 main；[协作流程](CONTRIBUTING.md)。技术说明见 [实现设计](docs/architecture.md)、[数据字典](docs/data_dictionary.md)、[EC2 部署准备](docs/deployment_ec2.md)、[组件来源](THIRD_PARTY.md)。
 >
@@ -243,6 +243,8 @@ Windows 本地环境的安装、下载、初始化、全月处理、应用与测
 - [ ] 报告 PDF、源码 ZIP 和 slides 满足课程要求，并核对最新截止日期。
 
 ## 9. 实现计划与参考
+
+**AWS Academy 多机实操：见 [EC2 分布式实验完整流程](docs/AWS_ACADEMY_EXPERIMENT_GUIDE.md)**。三台真实 EC2 的部署、1/2 workers 对比和云端 SQL 测量已完成；图表、CSV、截图与讲解建议见 [AWS 实验结果](docs/AWS_EXPERIMENT_RESULTS.md)。
 
 **最新任务归属、slides 前排期、逐页 PPT 和实验交接见 [TEAM_EXECUTION_PLAN.md](TEAM_EXECUTION_PLAN.md)。** 完整项目的技术工作包与实验细节见 [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md)；涉及角色、优先级和日期时，以最新执行计划为准。
 

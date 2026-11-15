@@ -1,6 +1,8 @@
 # EC2 deployment preparation
 
-The Windows local implementation is tested. Docker, EC2 and multi-host execution are prepared configuration paths and **have not been executed on this machine**. Do not describe the local measurements as distributed scaling results.
+For the AWS Academy three-host experiment, follow the [step-by-step guide](AWS_ACADEMY_EXPERIMENT_GUIDE.md). It includes a separate host-network Compose file, shared NFS setup, and a 1/2-worker measurement collector. These cloud instructions are not proof of a completed deployment.
+
+The three-host path in `deploy/aws/compose.yaml` was executed on three Ubuntu 24.04 EC2 instances on 2026-11-15. See [measured results and evidence](AWS_EXPERIMENT_RESULTS.md). The original single-host Compose/overlay examples below remain separate configuration paths, not newly verified by the three-host experiment. Windows local measurements remain distinct from the EC2 scaling measurements.
 
 ## Same application on one Linux EC2 instance
 

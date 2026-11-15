@@ -1,0 +1,148 @@
+{
+  "description": "Warm database measurements; no Streamlit cache. Counts and sums reconciled before timing. SQL latency measures database query optimization; Spark worker scaling is evaluated separately.",
+  "environment": {
+    "config": {
+      "fractions": [
+        0.033,
+        0.165,
+        0.33
+      ],
+      "etl_repeats": 3,
+      "warmups": 3,
+      "query_repeats": 20,
+      "order_seed": 4651,
+      "float_rel_tolerance": 1e-09,
+      "float_abs_tolerance": 1e-06,
+      "fixed_zone": 161,
+      "spatial_radii_m": [
+        500,
+        2000,
+        5000
+      ]
+    },
+    "environment": {
+      "deployment": "Three EC2 t2.medium instances in us-east-1a; query engine on control",
+      "spark_master": "spark://172.31.36.121:7077",
+      "driver_os": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.36",
+      "driver_python": "3.13.7 (main, Sep 30 2025, 00:38:53) [GCC 12.2.0]",
+      "resources": {
+        "SPARK_MASTER": "spark://172.31.36.121:7077",
+        "SPARK_DRIVER_HOST": "172.31.36.121",
+        "SPARK_DRIVER_MEMORY": "1g",
+        "SPARK_CORES_MAX": "4",
+        "SPARK_EXECUTOR_CORES": "2",
+        "SPARK_EXECUTOR_MEMORY": "1g",
+        "SPARK_SHUFFLE_PARTITIONS": "8",
+        "JDBC_PARTITIONS": "2",
+        "TAXI_INPUT_URI": "/project/data/shared/raw/yellow_tripdata_2024-01.parquet",
+        "TAXI_OUTPUT_URI": "file:///project/data/shared/processed",
+        "PYSPARK_SUBMIT_ARGS": "--conf spark.eventLog.enabled=true --conf spark.eventLog.dir=file:///project/data/shared/events/20261115T073055018280Z --conf spark.eventLog.compress=false --conf spark.eventLog.rolling.enabled=false pyspark-shell"
+      },
+      "cache": "naturally warmed PostgreSQL buffers; application cache bypassed",
+      "timing": "same connection; execute and fetch all results; correctness checked; 20 measured repeats per condition"
+    },
+    "dataset_id": "cloud-w2-r3-20261115T073055018280Z",
+    "input_rows": 2964624,
+    "clean_rows": 2870059,
+    "source_trial_config": "results/cloud/20261115T073055018280Z/config.json"
+  },
+  "query_summary": [
+    {
+      "scope": "all",
+      "zones": "all_zones",
+      "implementation": "aggregate",
+      "p50_ms": 74.65538249994097,
+      "p95_ms": 76.34628274995521,
+      "repeats": 20
+    },
+    {
+      "scope": "all",
+      "zones": "all_zones",
+      "implementation": "detail",
+      "p50_ms": 1970.2111575001027,
+      "p95_ms": 2041.2848639500228,
+      "repeats": 20
+    },
+    {
+      "scope": "all",
+      "zones": "fixed_zone",
+      "implementation": "aggregate",
+      "p50_ms": 12.369726500082834,
+      "p95_ms": 13.094823300093594,
+      "repeats": 20
+    },
+    {
+      "scope": "all",
+      "zones": "fixed_zone",
+      "implementation": "detail",
+      "p50_ms": 231.9202360000645,
+      "p95_ms": 237.45351775006614,
+      "repeats": 20
+    },
+    {
+      "scope": "day",
+      "zones": "all_zones",
+      "implementation": "aggregate",
+      "p50_ms": 2.9906804999200176,
+      "p95_ms": 3.535971249914382,
+      "repeats": 20
+    },
+    {
+      "scope": "day",
+      "zones": "all_zones",
+      "implementation": "detail",
+      "p50_ms": 48.61908200007292,
+      "p95_ms": 49.42555994986151,
+      "repeats": 20
+    },
+    {
+      "scope": "day",
+      "zones": "fixed_zone",
+      "implementation": "aggregate",
+      "p50_ms": 0.42117050008982915,
+      "p95_ms": 0.8151859001486629,
+      "repeats": 20
+    },
+    {
+      "scope": "day",
+      "zones": "fixed_zone",
+      "implementation": "detail",
+      "p50_ms": 2.051658500022313,
+      "p95_ms": 3.1055404500193617,
+      "repeats": 20
+    },
+    {
+      "scope": "day_hour",
+      "zones": "all_zones",
+      "implementation": "aggregate",
+      "p50_ms": 0.6549969999696259,
+      "p95_ms": 1.0750453499781545,
+      "repeats": 20
+    },
+    {
+      "scope": "day_hour",
+      "zones": "all_zones",
+      "implementation": "detail",
+      "p50_ms": 2.0949910000354066,
+      "p95_ms": 2.724147549827194,
+      "repeats": 20
+    },
+    {
+      "scope": "day_hour",
+      "zones": "fixed_zone",
+      "implementation": "aggregate",
+      "p50_ms": 0.26795350004249485,
+      "p95_ms": 0.7035976501128975,
+      "repeats": 20
+    },
+    {
+      "scope": "day_hour",
+      "zones": "fixed_zone",
+      "implementation": "detail",
+      "p50_ms": 0.43381600005432114,
+      "p95_ms": 0.8200091500953022,
+      "repeats": 20
+    }
+  ],
+  "figure_source_sha256": "b4445d6fa65887835a1331f3011597561ac8fdb1db5709f8283d246a10841a8d"
+}

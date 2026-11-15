@@ -1,0 +1,32 @@
+{
+  "recorded_at_utc8": "2026-11-15T16:03:53.350252+08:00",
+  "control": {
+    "instance_id": "i-08e06423e3d6823a4",
+    "public_ip": "54.209.199.224",
+    "state": "running; app health verified",
+    "app_health": "ok",
+    "alive_spark_workers_after_cleanup": 0
+  },
+  "worker1": {
+    "public_ip_at_experiment": "3.93.55.73",
+    "os_shutdown_command": "accepted",
+    "ssh_port_reachable_after_shutdown": true,
+    "aws_control_plane_state": "not queried; default EBS shutdown behavior is stop",
+    "spark_worker_service": "stopped",
+    "ssh_session_after_shutdown": "connection reset before SSH key exchange",
+    "state": "OS poweroff command accepted; EC2 control-plane state not queried"
+  },
+  "worker2": {
+    "public_ip_at_experiment": "54.81.75.199",
+    "os_shutdown_command": "accepted",
+    "ssh_port_reachable_after_shutdown": true,
+    "aws_control_plane_state": "not queried; default EBS shutdown behavior is stop",
+    "spark_worker_service": "stopped",
+    "ssh_session_after_shutdown": "connection reset before SSH key exchange",
+    "state": "OS poweroff command accepted; EC2 control-plane state not queried"
+  },
+  "cloud_app_local_url": "http://127.0.0.1:18501",
+  "evidence_archive_sha256_verified": true,
+  "old_instances": "not modified",
+  "billing_note": "Control and retained EBS may continue to incur charges; AWS console is authoritative."
+}

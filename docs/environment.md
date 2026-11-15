@@ -1,5 +1,7 @@
 # Verified local environment
 
+The three-EC2 Linux deployment was additionally validated on 2026-11-15; see [AWS results](AWS_EXPERIMENT_RESULTS.md). The version table below remains the original Windows local environment and must not be relabeled as the EC2 environment.
+
 Validated on 2026-11-14, Windows 11 build 26300, x86-64, 24 logical CPUs and 33,752,997,888 bytes physical memory (about 31.4 GiB). These are host totals, not dedicated allocations. Local Spark uses two worker threads, four shuffle partitions, 2 GiB configured driver heap and at most two JDBC writer partitions.
 
 | Component | Local version / location |

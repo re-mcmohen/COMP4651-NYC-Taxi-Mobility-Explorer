@@ -1,0 +1,48 @@
+{
+  "run_id": "8855946d-38a3-4d9c-a9da-7aa27c3daddc",
+  "status": "success",
+  "config": {
+    "month": "2024-01",
+    "sample_seed": 4651,
+    "sample_modulus": 1000000,
+    "required_columns": [
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "PULocationID",
+      "DOLocationID",
+      "trip_distance",
+      "fare_amount"
+    ],
+    "timezone": "America/New_York",
+    "jdbc_batch_size": 10000,
+    "dataset_id": "cloud-w2-r1-20261115T072527920545Z",
+    "fraction": 1,
+    "spark_master": "spark://172.31.36.121:7077",
+    "shuffle_partitions": 8,
+    "jdbc_partitions": 2,
+    "sampling": "pmod(xxhash64(required original fields,seed),modulus)<floor(fraction*modulus)",
+    "timestamp_semantics": "New York wall-clock TIMESTAMP_NTZ; January has no DST transition",
+    "input_uri": "/project/data/shared/raw/yellow_tripdata_2024-01.parquet",
+    "input_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+    "spark_version": "4.0.1",
+    "output_uri": "file:///project/data/shared/processed/cloud-w2-r1-20261115T072527920545Z/8855946d-38a3-4d9c-a9da-7aa27c3daddc"
+  },
+  "quality": {
+    "outside_month": 18,
+    "invalid_duration": 870,
+    "invalid_fare": 34064,
+    "accepted": 2870059,
+    "invalid_distance": 59613,
+    "input": 2964624,
+    "rejected": 94565,
+    "aggregate_rows": 73902
+  },
+  "timings": {
+    "spark_start_seconds": 8.485886748999974,
+    "clean_aggregate_seconds": 16.641047200999992,
+    "parquet_write_seconds": 4.774457880999989,
+    "jdbc_write_seconds": 14.00715335200016,
+    "end_to_end_seconds": 61.138991256000054,
+    "validation_publish_seconds": 17.19487312000001
+  }
+}

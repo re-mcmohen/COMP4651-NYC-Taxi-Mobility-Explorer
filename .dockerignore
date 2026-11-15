@@ -3,6 +3,11 @@
 .runtime
 .cache
 .env
+.env.*
+*.pem
+cloud-code.tar.gz
+.streamlit/secrets.toml
+.streamlit/credentials.toml
 data
 results
 artifacts

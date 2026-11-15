@@ -1,0 +1,16 @@
+{
+  "successful_tasks_by_host": {
+    "172.31.33.56": 44
+  },
+  "successful_tasks_by_executor": {
+    "0": 44
+  },
+  "app_ids": [
+    "app-20261115072403-0005"
+  ],
+  "parse_errors": [],
+  "expected_hosts": [
+    "172.31.33.56"
+  ],
+  "all_expected_hosts_executed_tasks": true
+}

@@ -32,7 +32,11 @@ def render(folder):
         ax.set_ylim(bottom=0)
         fig.tight_layout(); fig.savefig(figures / "etl_scaling.png"); plt.close(fig)
     config = json.loads((folder / "config.json").read_text()) if (folder / "config.json").exists() else {}
-    description = "Warm database measurements; no Streamlit cache. Counts and sums reconciled before timing. Nested hash samples are materialized before ETL timing; each scale reads its own files. Clean + aggregate includes input I/O and quality checks; startup, Parquet output, JDBC write and publish are recorded separately. Single-machine local mode is not a cluster scaling result."
+    description = "Warm database measurements; no Streamlit cache. Counts and sums reconciled before timing. SQL latency measures database query optimization; Spark worker scaling is evaluated separately."
+    if (folder / "etl_runs.csv").exists():
+        description += " Nested hash samples are materialized before ETL timing; each scale reads its own files. Clean + aggregate includes input I/O and quality checks; startup, Parquet output, JDBC write and publish are recorded separately."
+    if config.get("environment", {}).get("spark_master", "").startswith("local"):
+        description += " Single-machine local mode is not a cluster scaling result."
     report = dict(description=description,environment=config,query_summary=qsum.to_dict("records"),
                   figure_source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
     (folder / "summary.json").write_text(json.dumps(report,indent=2),encoding="utf-8")

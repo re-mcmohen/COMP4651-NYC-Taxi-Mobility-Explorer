@@ -1,0 +1,6 @@
+{
+  "control": {"public_ip":"54.209.199.224","private_ip":"172.31.36.121","instance_id":"i-08e06423e3d6823a4"},
+  "worker1": {"public_ip":"3.93.55.73","private_ip":"172.31.33.56","instance_id":"i-003c6ec685a053fd8"},
+  "worker2": {"public_ip":"54.81.75.199","private_ip":"172.31.45.199","instance_id":"i-0dcf9143776c77f4e"},
+  "region":"us-east-1","availability_zone":"us-east-1a","instance_type":"t2.medium","os":"Ubuntu 24.04.5 LTS","architecture":"x86_64"
+}

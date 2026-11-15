@@ -1,0 +1,13 @@
+{
+  "browser_version": "157.0.4341.46",
+  "errors": [],
+  "cloud_app": "SSH localhost:18501 -> control localhost:8501",
+  "cloud_master": "SSH localhost:18080 -> control private IP:8080",
+  "map_and_chart_rendering_waited": true,
+  "checked_tabs": [
+    "Map & time",
+    "Compare zones",
+    "Nearby zones",
+    "Measured performance"
+  ]
+}

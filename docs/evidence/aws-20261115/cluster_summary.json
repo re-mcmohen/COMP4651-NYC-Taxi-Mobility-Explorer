@@ -1,0 +1,35 @@
+{
+  "input_rows": 2964624,
+  "clean_rows": 2870059,
+  "summary": [
+    {
+      "workers": 1,
+      "repetitions": 3,
+      "clean_aggregate_seconds_median": 19.62039565300006,
+      "clean_aggregate_seconds_min": 19.590288925000095,
+      "clean_aggregate_seconds_max": 20.0834935649998,
+      "end_to_end_seconds_median": 70.23716382300017,
+      "end_to_end_seconds_min": 68.53744585699997,
+      "end_to_end_seconds_max": 74.46842537900011,
+      "jdbc_write_seconds_median": 15.721920978999833,
+      "jdbc_write_seconds_min": 15.716829555999993,
+      "jdbc_write_seconds_max": 16.061746987000106
+    },
+    {
+      "workers": 2,
+      "repetitions": 3,
+      "clean_aggregate_seconds_median": 16.641047200999992,
+      "clean_aggregate_seconds_min": 16.49689378500011,
+      "clean_aggregate_seconds_max": 16.96809687500013,
+      "end_to_end_seconds_median": 61.99281814599999,
+      "end_to_end_seconds_min": 61.138991256000054,
+      "end_to_end_seconds_max": 63.003352537999945,
+      "jdbc_write_seconds_median": 13.82437505400003,
+      "jdbc_write_seconds_min": 13.824215750000121,
+      "jdbc_write_seconds_max": 14.00715335200016
+    }
+  ],
+  "compute_speedup_1_to_2": 1.1790361156971558,
+  "compute_parallel_efficiency": 0.5895180578485779,
+  "note": "Observed strong-scaling on this EC2/NFS topology; 2 to 4 executor cores. Not compared to Windows local results."
+}

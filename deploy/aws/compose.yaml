@@ -1,0 +1,78 @@
+# Linux EC2 only. Run from the project root with --project-directory "$PWD".
+# Every service is bound to its host network. The security group restricts traffic.
+x-runtime: &runtime
+  image: taxi-etl:cloud
+  network_mode: host
+  working_dir: /project
+  env_file: .env.cloud
+  environment:
+    SPARK_LOCAL_IP: ${NODE_PRIVATE_IP:?Set NODE_PRIVATE_IP}
+    SPARK_DAEMON_MEMORY: 512m
+  volumes:
+    - .:/project
+    - /srv/taxi-shared:/project/data/shared
+
+services:
+  db:
+    image: postgis/postgis:17-3.6@sha256:1ac10b2551ba84ae05db8e7da477afcd0a3fede99bcb7705da2ee157390cb095
+    network_mode: host
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-taxi}
+      POSTGRES_USER: ${PGUSER:-taxi}
+      POSTGRES_PASSWORD: ${PGPASSWORD:?Set PGPASSWORD}
+      PGHOST: ${MASTER_PRIVATE_IP:?Set MASTER_PRIVATE_IP}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    command: ['postgres', '-p', '55432', '-c', 'listen_addresses=${MASTER_PRIVATE_IP:?Set MASTER_PRIVATE_IP}']
+    volumes:
+      - ./data/postgres-cloud:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -h "$${PGHOST:-127.0.0.1}" -p 55432 -U "$${POSTGRES_USER}"']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  etl:
+    <<: *runtime
+    build:
+      context: .
+      dockerfile: Dockerfile.etl
+  master:
+    <<: *runtime
+    command:
+      - /usr/local/lib/python3.13/site-packages/pyspark/bin/spark-class
+      - org.apache.spark.deploy.master.Master
+      - --host
+      - ${MASTER_PRIVATE_IP:?Set MASTER_PRIVATE_IP}
+      - --port
+      - '7077'
+      - --webui-port
+      - '8080'
+  worker:
+    <<: *runtime
+    command:
+      - /usr/local/lib/python3.13/site-packages/pyspark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - --host
+      - ${NODE_PRIVATE_IP:?Set NODE_PRIVATE_IP}
+      - --port
+      - '39003'
+      - --webui-port
+      - '8081'
+      - --cores
+      - '2'
+      - --memory
+      - '2g'
+      - --work-dir
+      - /project/data/spark/worker
+      - spark://${MASTER_PRIVATE_IP:?Set MASTER_PRIVATE_IP}:7077
+  app:
+    image: taxi-app:cloud
+    build:
+      context: .
+      dockerfile: Dockerfile.app
+    network_mode: host
+    working_dir: /project
+    env_file: .env.cloud
+    volumes:
+      - .:/project
+    command: ['python', '-m', 'streamlit', 'run', 'app/Home.py', '--server.address=127.0.0.1', '--server.port=8501', '--server.headless=true', '--browser.gatherUsageStats=false']
