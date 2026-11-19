@@ -1,0 +1,37 @@
+{
+  "captured_date": "2026-11-19",
+  "region": "us-east-1",
+  "availability_zone": "us-east-1d",
+  "instance_type": "t2.medium",
+  "base_project_commit": "60d95bfd7f1c72ce562e9bd10d21b3c98a8b1ad5",
+  "nodes": [
+    {
+      "role": "control",
+      "private_ip": "172.31.21.62",
+      "snapshot": "172.31.21.62 172.17.0.1 \nThu Nov 19 08:09:46 UTC 2026\nUbuntu 24.04.5 LTS\nx86_64\n2\n               total        used        free      shared  buff/cache   available\nMem:            3907        1047         727         142        2579        2860\nNAME      SIZE TYPE\nloop0    28.4M loop\nloop1      74M loop\nloop2    32.5M loop\nxvda       30G disk\n├─xvda1    29G part\n├─xvda14    4M part\n├─xvda15  106M part\n└─xvda16  913M part\n29.1.3\nDocker Compose version 2.40.3+ds1-0ubuntu1~24.04.1\nsha256:4ea22e2da89d4adeae98addf5823ffe0c564c63080dc1c0e38b41ad29321b709\nsha256:2e6fd40f8681e978e52fdc033632b57f8c9de44315efef78f23d0dd4fa5426bf\n/srv/taxi-shared  172.31.27.158(sync,wdelay,hide,no_subtree_check,fsid=0,sec=sys,rw,secure,root_squash,no_all_squash)\n/srv/taxi-shared  172.31.21.148(sync,wdelay,hide,no_subtree_check,fsid=0,sec=sys,rw,secure,root_squash,no_all_squash)\n/srv/taxi-shared  172.31.20.215(sync,wdelay,hide,no_subtree_check,fsid=0,sec=sys,rw,secure,root_squash,no_all_squash)"
+    },
+    {
+      "role": "worker1",
+      "private_ip": "172.31.20.215",
+      "snapshot": "172.31.20.215 172.17.0.1 \nThu Nov 19 08:09:45 UTC 2026\nUbuntu 24.04.5 LTS\nx86_64\n2\n               total        used        free      shared  buff/cache   available\nMem:            3907         784         806           1        2608        3123\nNAME      SIZE TYPE\nloop0    28.4M loop\nloop1      74M loop\nloop2    32.5M loop\nxvda       30G disk\n├─xvda1    29G part\n├─xvda14    4M part\n├─xvda15  106M part\n└─xvda16  913M part\n29.1.3\nDocker Compose version 2.40.3+ds1-0ubuntu1~24.04.1\nsha256:4ea22e2da89d4adeae98addf5823ffe0c564c63080dc1c0e38b41ad29321b709\nsha256:1f48793e56d21930953669c5bb76c4e3f4102b43cabcc8deb0d8a8c694a6b23c\n/srv/taxi-shared 172.31.21.62:/ nfs4   rw,relatime,vers=4.1,rsize=524288,wsize=524288,namlen=255,acregmin=0,acregmax=0,acdirmin=0,acdirmax=0,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=172.31.20.215,lookupcache=none,local_lock=none,addr=172.31.21.62"
+    },
+    {
+      "role": "worker2",
+      "private_ip": "172.31.21.148",
+      "snapshot": "172.31.21.148 172.17.0.1 \nThu Nov 19 08:09:45 UTC 2026\nUbuntu 24.04.5 LTS\nx86_64\n2\n               total        used        free      shared  buff/cache   available\nMem:            3907         800         890           1        2507        3107\nNAME      SIZE TYPE\nloop0    28.4M loop\nloop1      74M loop\nloop2    32.5M loop\nxvda       30G disk\n├─xvda1    29G part\n├─xvda14    4M part\n├─xvda15  106M part\n└─xvda16  913M part\n29.1.3\nDocker Compose version 2.40.3+ds1-0ubuntu1~24.04.1\nsha256:4ea22e2da89d4adeae98addf5823ffe0c564c63080dc1c0e38b41ad29321b709\nsha256:8e6fa9c19c7a880a33d13317d35720dfac5a4d57138ee79c2fce000d3e3a06c9\n/srv/taxi-shared 172.31.21.62:/ nfs4   rw,relatime,vers=4.1,rsize=524288,wsize=524288,namlen=255,acregmin=0,acregmax=0,acdirmin=0,acdirmax=0,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=172.31.21.148,lookupcache=none,local_lock=none,addr=172.31.21.62"
+    },
+    {
+      "role": "worker3",
+      "private_ip": "172.31.27.158",
+      "snapshot": "172.31.27.158 172.17.0.1 \nThu Nov 19 08:09:52 UTC 2026\nUbuntu 24.04.5 LTS\nx86_64\n2\n               total        used        free      shared  buff/cache   available\nMem:            3907         791         779           1        2630        3116\nNAME      SIZE TYPE\nloop0    28.4M loop\nloop1      74M loop\nloop2    32.5M loop\nxvda       30G disk\n├─xvda1    29G part\n├─xvda14    4M part\n├─xvda15  106M part\n└─xvda16  913M part\n29.1.3\nDocker Compose version 2.40.3+ds1-0ubuntu1~24.04.1\nsha256:4ea22e2da89d4adeae98addf5823ffe0c564c63080dc1c0e38b41ad29321b709\nsha256:c78f278a446ed8d8a7a26ef959d0eb2664e285684b62eeb9ed803869af4a882a\n/srv/taxi-shared 172.31.21.62:/ nfs4   rw,relatime,vers=4.1,rsize=524288,wsize=524288,namlen=255,acregmin=0,acregmax=0,acdirmin=0,acdirmax=0,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,clientaddr=172.31.27.158,lookupcache=none,local_lock=none,addr=172.31.21.62"
+    }
+  ],
+  "spark": {
+    "version": "4.0.1",
+    "executor_cores": 2,
+    "executor_heap": "1g",
+    "driver_heap": "1g",
+    "shuffle_partitions": 8
+  },
+  "cpu_credit_balance": "not collected"
+}

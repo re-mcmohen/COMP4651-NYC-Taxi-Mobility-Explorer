@@ -1,0 +1,48 @@
+{
+  "run_id": "996b6a31-14ef-40f4-a35d-3def6cfae760",
+  "status": "success",
+  "config": {
+    "month": "2024-01",
+    "sample_seed": 4651,
+    "sample_modulus": 1000000,
+    "required_columns": [
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "PULocationID",
+      "DOLocationID",
+      "trip_distance",
+      "fare_amount"
+    ],
+    "timezone": "America/New_York",
+    "jdbc_batch_size": 10000,
+    "dataset_id": "bench-20261119T081645334402Z",
+    "fraction": 1,
+    "spark_master": "spark://172.31.21.62:7077",
+    "shuffle_partitions": 8,
+    "jdbc_partitions": 2,
+    "sampling": "pmod(xxhash64(required original fields,seed),modulus)<floor(fraction*modulus)",
+    "timestamp_semantics": "New York wall-clock TIMESTAMP_NTZ; January has no DST transition",
+    "input_uri": "/project/data/shared/raw/split",
+    "input_manifest": null,
+    "spark_version": "4.0.1",
+    "output_uri": "file:///project/data/shared/processed/bench-20261119T081645334402Z/996b6a31-14ef-40f4-a35d-3def6cfae760"
+  },
+  "quality": {
+    "invalid_duration": 870,
+    "invalid_fare": 34064,
+    "accepted": 2870059,
+    "invalid_distance": 59613,
+    "outside_month": 18,
+    "input": 2964624,
+    "rejected": 94565,
+    "aggregate_rows": 73902
+  },
+  "timings": {
+    "spark_start_seconds": 8.314958655000055,
+    "clean_aggregate_seconds": 14.995662110000012,
+    "parquet_write_seconds": 4.985373012999844,
+    "jdbc_write_seconds": 11.584862260999898,
+    "end_to_end_seconds": 59.000027344000046,
+    "validation_publish_seconds": 19.08604198199987
+  }
+}

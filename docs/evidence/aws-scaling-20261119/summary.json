@@ -1,0 +1,646 @@
+[
+  {
+    "scope": "full_month",
+    "workers": 1,
+    "profile": "original",
+    "repetitions": 3,
+    "input_rows": 2964624,
+    "accepted_rows": 2870059,
+    "clean_rows_per_second": 161609.55285755414,
+    "pipeline_rows_per_second": 42618.403959910036,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 18.344361131999904,
+        "min": 18.27923855500012,
+        "max": 19.00873852099994
+      },
+      "end_to_end_seconds": {
+        "median": 69.56206062499996,
+        "min": 68.040114099,
+        "max": 69.912771411
+      },
+      "process_wall_seconds": {
+        "median": 80.77576365200002,
+        "min": 76.54431222500011,
+        "max": 81.40900562599995
+      },
+      "spark_start_seconds": {
+        "median": 8.294437052000376,
+        "min": 8.224515739000026,
+        "max": 9.336507744000073
+      },
+      "parquet_write_seconds": {
+        "median": 5.85433527799978,
+        "min": 5.440490840999928,
+        "max": 6.271169898000153
+      },
+      "jdbc_write_seconds": {
+        "median": 15.597858627999813,
+        "min": 15.132727380000233,
+        "max": 15.854015798999853
+      },
+      "validation_publish_seconds": {
+        "median": 20.87064168300003,
+        "min": 19.303564125000094,
+        "max": 21.58455908299993
+      },
+      "nonempty_scan_tasks": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "scan_peak_100ms": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "scan_hosts": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    }
+  },
+  {
+    "scope": "full_month",
+    "workers": 1,
+    "profile": "split",
+    "repetitions": 3,
+    "input_rows": 2964624,
+    "accepted_rows": 2870059,
+    "clean_rows_per_second": 174321.32995537797,
+    "pipeline_rows_per_second": 45848.61313710706,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 17.006662356000106,
+        "min": 16.8112555419998,
+        "max": 17.129977158999964
+      },
+      "end_to_end_seconds": {
+        "median": 64.66114887999993,
+        "min": 61.97907583899996,
+        "max": 67.01752966999993
+      },
+      "process_wall_seconds": {
+        "median": 75.820245484,
+        "min": 71.03667654800006,
+        "max": 78.5379614970002
+      },
+      "spark_start_seconds": {
+        "median": 8.177094658999977,
+        "min": 7.86857905099987,
+        "max": 8.20749869899987
+      },
+      "parquet_write_seconds": {
+        "median": 5.350248426999997,
+        "min": 5.01818306999985,
+        "max": 5.5092324740001
+      },
+      "jdbc_write_seconds": {
+        "median": 12.358287884999982,
+        "min": 12.236615218999987,
+        "max": 13.253965574000176
+      },
+      "validation_publish_seconds": {
+        "median": 21.540813106000087,
+        "min": 19.047981514999947,
+        "max": 24.027104337999845
+      },
+      "nonempty_scan_tasks": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "scan_peak_100ms": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "scan_hosts": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    }
+  },
+  {
+    "scope": "full_month",
+    "workers": 2,
+    "profile": "original",
+    "repetitions": 3,
+    "input_rows": 2964624,
+    "accepted_rows": 2870059,
+    "clean_rows_per_second": 188451.61322946518,
+    "pipeline_rows_per_second": 47340.10494223882,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 15.731486450000148,
+        "min": 15.598601823000081,
+        "max": 15.769855430000007
+      },
+      "end_to_end_seconds": {
+        "median": 62.623942292000265,
+        "min": 62.17317346499999,
+        "max": 65.4084502950002
+      },
+      "process_wall_seconds": {
+        "median": 75.06241341399982,
+        "min": 68.3649861099999,
+        "max": 75.90097336399981
+      },
+      "spark_start_seconds": {
+        "median": 8.682261762000053,
+        "min": 8.348732551000012,
+        "max": 9.92088808099993
+      },
+      "parquet_write_seconds": {
+        "median": 4.8801032469999654,
+        "min": 4.872823890000063,
+        "max": 5.100868137999896
+      },
+      "jdbc_write_seconds": {
+        "median": 13.82982456000002,
+        "min": 13.734394899000108,
+        "max": 14.105691098999841
+      },
+      "validation_publish_seconds": {
+        "median": 19.634986801000196,
+        "min": 17.904272537999987,
+        "max": 21.979572253999777
+      },
+      "nonempty_scan_tasks": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      },
+      "scan_peak_100ms": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      },
+      "scan_hosts": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      }
+    }
+  },
+  {
+    "scope": "full_month",
+    "workers": 2,
+    "profile": "split",
+    "repetitions": 3,
+    "input_rows": 2964624,
+    "accepted_rows": 2870059,
+    "clean_rows_per_second": 197698.77303537066,
+    "pipeline_rows_per_second": 49935.87487507552,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 14.995662110000012,
+        "min": 14.816909894999753,
+        "max": 15.740727763999985
+      },
+      "end_to_end_seconds": {
+        "median": 59.36862040400001,
+        "min": 59.000027344000046,
+        "max": 61.450058948000105
+      },
+      "process_wall_seconds": {
+        "median": 69.894302961,
+        "min": 68.46836725999992,
+        "max": 72.56021723100002
+      },
+      "spark_start_seconds": {
+        "median": 8.314958655000055,
+        "min": 8.22450281600004,
+        "max": 9.852686115999859
+      },
+      "parquet_write_seconds": {
+        "median": 4.717997317000027,
+        "min": 4.62607679000007,
+        "max": 4.985373012999844
+      },
+      "jdbc_write_seconds": {
+        "median": 11.488687440999911,
+        "min": 11.473150266999937,
+        "max": 11.584862260999898
+      },
+      "validation_publish_seconds": {
+        "median": 19.721683889000133,
+        "min": 19.08604198199987,
+        "max": 20.083737870999812
+      },
+      "nonempty_scan_tasks": {
+        "median": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "scan_peak_100ms": {
+        "median": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "scan_hosts": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      }
+    }
+  },
+  {
+    "scope": "full_month",
+    "workers": 2,
+    "profile": "split-jdbc",
+    "repetitions": 3,
+    "input_rows": 2964624,
+    "accepted_rows": 2870059,
+    "clean_rows_per_second": 193866.37480220705,
+    "pipeline_rows_per_second": 50871.94178129923,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 15.29210005099992,
+        "min": 15.204742499000076,
+        "max": 15.557169924999926
+      },
+      "end_to_end_seconds": {
+        "median": 58.2762107399999,
+        "min": 57.87532270999998,
+        "max": 59.56671354900004
+      },
+      "process_wall_seconds": {
+        "median": 68.74429531299984,
+        "min": 64.90349607100006,
+        "max": 68.84370253700013
+      },
+      "spark_start_seconds": {
+        "median": 8.474153417999787,
+        "min": 8.348081311999977,
+        "max": 9.205757202999848
+      },
+      "parquet_write_seconds": {
+        "median": 4.637453506999918,
+        "min": 4.398140117999901,
+        "max": 4.699552390000008
+      },
+      "jdbc_write_seconds": {
+        "median": 9.582712006000065,
+        "min": 9.496703576000073,
+        "max": 10.270360299999993
+      },
+      "validation_publish_seconds": {
+        "median": 20.313846526999896,
+        "min": 19.22666398499996,
+        "max": 20.90273203200013
+      },
+      "nonempty_scan_tasks": {
+        "median": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "scan_peak_100ms": {
+        "median": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "scan_hosts": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      }
+    }
+  },
+  {
+    "scope": "full_month",
+    "workers": 3,
+    "profile": "original",
+    "repetitions": 3,
+    "input_rows": 2964624,
+    "accepted_rows": 2870059,
+    "clean_rows_per_second": 205475.43850214622,
+    "pipeline_rows_per_second": 46741.29948451738,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 14.428118618999974,
+        "min": 14.279057146000014,
+        "max": 14.640824672999997
+      },
+      "end_to_end_seconds": {
+        "median": 63.42622119400005,
+        "min": 62.64672078800004,
+        "max": 63.89840574100003
+      },
+      "process_wall_seconds": {
+        "median": 72.90611880699998,
+        "min": 71.08098628699997,
+        "max": 74.26413176400001
+      },
+      "spark_start_seconds": {
+        "median": 8.527110836999782,
+        "min": 8.247964617999969,
+        "max": 10.07043219700006
+      },
+      "parquet_write_seconds": {
+        "median": 3.9082770979998713,
+        "min": 3.7708464559999584,
+        "max": 3.972264822999932
+      },
+      "jdbc_write_seconds": {
+        "median": 16.732012232000216,
+        "min": 15.413945984000065,
+        "max": 17.044542458999786
+      },
+      "validation_publish_seconds": {
+        "median": 19.699360911999975,
+        "min": 19.103459546000067,
+        "max": 20.01865052900007
+      },
+      "nonempty_scan_tasks": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      },
+      "scan_peak_100ms": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      },
+      "scan_hosts": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      }
+    }
+  },
+  {
+    "scope": "full_month",
+    "workers": 3,
+    "profile": "split",
+    "repetitions": 3,
+    "input_rows": 2964624,
+    "accepted_rows": 2870059,
+    "clean_rows_per_second": 206124.95074006086,
+    "pipeline_rows_per_second": 49361.31438583136,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 14.382654741000351,
+        "min": 14.143880426999885,
+        "max": 14.63638777299991
+      },
+      "end_to_end_seconds": {
+        "median": 60.05966487900014,
+        "min": 58.175599754999894,
+        "max": 62.198152224999944
+      },
+      "process_wall_seconds": {
+        "median": 69.07502773500005,
+        "min": 67.56168193200006,
+        "max": 71.99804035800025
+      },
+      "spark_start_seconds": {
+        "median": 8.236601164000149,
+        "min": 7.9332729170000675,
+        "max": 10.145486375000019
+      },
+      "parquet_write_seconds": {
+        "median": 4.099143728999934,
+        "min": 3.99474662800003,
+        "max": 4.100453630999709
+      },
+      "jdbc_write_seconds": {
+        "median": 12.061061839000104,
+        "min": 11.643391699999938,
+        "max": 13.813609225999926
+      },
+      "validation_publish_seconds": {
+        "median": 20.321666026000003,
+        "min": 19.563858593999953,
+        "max": 21.238987701000042
+      },
+      "nonempty_scan_tasks": {
+        "median": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "scan_peak_100ms": {
+        "median": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "scan_hosts": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      }
+    }
+  },
+  {
+    "scope": "full_month",
+    "workers": 3,
+    "profile": "split-jdbc",
+    "repetitions": 3,
+    "input_rows": 2964624,
+    "accepted_rows": 2870059,
+    "clean_rows_per_second": 211316.34122285567,
+    "pipeline_rows_per_second": 52416.52088941355,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 14.029317292000087,
+        "min": 13.65934390700022,
+        "max": 14.394271000000117
+      },
+      "end_to_end_seconds": {
+        "median": 56.55896174899999,
+        "min": 56.35856163099993,
+        "max": 56.96637200399982
+      },
+      "process_wall_seconds": {
+        "median": 67.24963114799993,
+        "min": 64.88818453699992,
+        "max": 67.52284206400009
+      },
+      "spark_start_seconds": {
+        "median": 8.28727314799994,
+        "min": 8.095447227000022,
+        "max": 8.485681634999992
+      },
+      "parquet_write_seconds": {
+        "median": 3.998121007000009,
+        "min": 3.9868836410000768,
+        "max": 4.076178986000059
+      },
+      "jdbc_write_seconds": {
+        "median": 9.632668149999972,
+        "min": 9.61048890200027,
+        "max": 9.803307618999952
+      },
+      "validation_publish_seconds": {
+        "median": 20.58927840399997,
+        "min": 19.563189240000156,
+        "max": 21.558463845000006
+      },
+      "nonempty_scan_tasks": {
+        "median": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "scan_peak_100ms": {
+        "median": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "scan_hosts": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      }
+    }
+  },
+  {
+    "scope": "replay",
+    "workers": 2,
+    "profile": "original",
+    "repetitions": 3,
+    "input_rows": 11858496,
+    "accepted_rows": 11480236,
+    "clean_rows_per_second": 480612.8077677716,
+    "pipeline_rows_per_second": null,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 24.673699510999995,
+        "min": 23.63574369400021,
+        "max": 24.831198416000007
+      },
+      "process_wall_seconds": {
+        "median": 34.7857005410001,
+        "min": 33.69071496400011,
+        "max": 34.871447034000084
+      },
+      "nonempty_scan_tasks": {
+        "median": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "scan_peak_100ms": {
+        "median": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "scan_hosts": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      }
+    }
+  },
+  {
+    "scope": "replay",
+    "workers": 2,
+    "profile": "split",
+    "repetitions": 3,
+    "input_rows": 11858496,
+    "accepted_rows": 11480236,
+    "clean_rows_per_second": 433115.22528563073,
+    "pipeline_rows_per_second": null,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 27.379540842000097,
+        "min": 27.29099046500005,
+        "max": 27.61924602499994
+      },
+      "process_wall_seconds": {
+        "median": 37.34632676699994,
+        "min": 37.19814252099968,
+        "max": 37.65547729400009
+      },
+      "nonempty_scan_tasks": {
+        "median": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "scan_peak_100ms": {
+        "median": 4.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "scan_hosts": {
+        "median": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      }
+    }
+  },
+  {
+    "scope": "replay",
+    "workers": 3,
+    "profile": "original",
+    "repetitions": 3,
+    "input_rows": 11858496,
+    "accepted_rows": 11480236,
+    "clean_rows_per_second": 571439.893431419,
+    "pipeline_rows_per_second": null,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 20.751956830999916,
+        "min": 20.712498793999657,
+        "max": 21.078087717000017
+      },
+      "process_wall_seconds": {
+        "median": 31.444243384999936,
+        "min": 30.69975292199979,
+        "max": 33.14188231899993
+      },
+      "nonempty_scan_tasks": {
+        "median": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "scan_peak_100ms": {
+        "median": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "scan_hosts": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      }
+    }
+  },
+  {
+    "scope": "replay",
+    "workers": 3,
+    "profile": "split",
+    "repetitions": 3,
+    "input_rows": 11858496,
+    "accepted_rows": 11480236,
+    "clean_rows_per_second": 583235.3417788361,
+    "pipeline_rows_per_second": null,
+    "metrics": {
+      "clean_aggregate_seconds": {
+        "median": 20.33226581200006,
+        "min": 20.009768882000117,
+        "max": 21.964276847000065
+      },
+      "process_wall_seconds": {
+        "median": 30.901915659000224,
+        "min": 30.473578371999793,
+        "max": 31.6778587849999
+      },
+      "nonempty_scan_tasks": {
+        "median": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "scan_peak_100ms": {
+        "median": 6.0,
+        "min": 6.0,
+        "max": 6.0
+      },
+      "scan_hosts": {
+        "median": 3.0,
+        "min": 3.0,
+        "max": 3.0
+      }
+    }
+  }
+]

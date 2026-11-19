@@ -246,6 +246,8 @@ Windows 本地环境的安装、下载、初始化、全月处理、应用与测
 
 **AWS Academy 多机实操：见 [EC2 分布式实验完整流程](docs/AWS_ACADEMY_EXPERIMENT_GUIDE.md)**。三台真实 EC2 的部署、1/2 workers 对比和云端 SQL 测量已完成；图表、CSV、截图与讲解建议见 [AWS 实验结果](docs/AWS_EXPERIMENT_RESULTS.md)。
 
+四台 EC2 的 1/2/3 worker 续测覆盖输入分片、JDBC 写入并发以及四倍重放。[Spark 扩展实验报告](docs/AWS_SCALING_FOLLOWUP.md)
+
 **最新任务归属、slides 前排期、逐页 PPT 和实验交接见 [TEAM_EXECUTION_PLAN.md](TEAM_EXECUTION_PLAN.md)。** 完整项目的技术工作包与实验细节见 [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md)；涉及角色、优先级和日期时，以最新执行计划为准。
 
 - [课程项目指南](docs/reference/Project_Guidelines_2026-1.pdf)：课程要求的来源。

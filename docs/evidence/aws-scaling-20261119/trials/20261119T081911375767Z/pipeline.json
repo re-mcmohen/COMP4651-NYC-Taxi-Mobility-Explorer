@@ -1,0 +1,20 @@
+{
+  "quality": {
+    "input": 11858496,
+    "accepted": 11480236,
+    "aggregate_rows": 73902,
+    "trip_count": 11480236,
+    "distance_sum": 42856528.679999985,
+    "fare_sum": 212334310.68,
+    "reasons": {
+      "outside_month": 72,
+      "invalid_duration": 3480,
+      "invalid_fare": 136256,
+      "accepted": 11480236,
+      "invalid_distance": 238452
+    }
+  },
+  "timings": {
+    "clean_aggregate_seconds": 24.673699510999995
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "trial_id": "20261119T084422190268Z",
+  "order": 11,
+  "workers": 2,
+  "profile": "original",
+  "repeat": 3,
+  "warmup": false,
+  "replay": true,
+  "source": "/project/data/shared/raw/replay-original",
+  "source_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+  "jdbc_partitions": null,
+  "shuffle_partitions": 8,
+  "allowed_hosts": [
+    "172.31.20.215",
+    "172.31.21.148",
+    "172.31.27.158"
+  ]
+}

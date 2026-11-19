@@ -1,0 +1,26 @@
+[
+  {
+    "repeat": 1,
+    "prepare_seconds": 3.2195214429998487,
+    "split_and_verify_seconds": 2.805590854000002,
+    "original_codec": "ZSTD",
+    "split_codec": "SNAPPY",
+    "split_bytes": 62712640
+  },
+  {
+    "repeat": 2,
+    "prepare_seconds": 2.480327756999941,
+    "split_and_verify_seconds": 2.2718216150001354,
+    "original_codec": "ZSTD",
+    "split_codec": "SNAPPY",
+    "split_bytes": 62712640
+  },
+  {
+    "repeat": 3,
+    "prepare_seconds": 2.4776389979997475,
+    "split_and_verify_seconds": 2.2937137099997926,
+    "original_codec": "ZSTD",
+    "split_codec": "SNAPPY",
+    "split_bytes": 62712640
+  }
+]

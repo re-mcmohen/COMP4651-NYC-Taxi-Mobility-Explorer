@@ -1,0 +1,56 @@
+{
+  "successful_tasks_by_host": {
+    "172.31.27.158": 28,
+    "172.31.21.148": 28
+  },
+  "successful_tasks_by_executor": {
+    "0": 28,
+    "1": 28
+  },
+  "app_ids": [
+    "app-20261119084051-0031"
+  ],
+  "parse_errors": [],
+  "scan": {
+    "stage": "1.0",
+    "stage_tasks": 4,
+    "input_tasks": 3,
+    "input_task_peak": 3,
+    "input_records": 2964624,
+    "input_bytes": 38296841,
+    "input_tasks_by_host": {
+      "172.31.27.158": 2,
+      "172.31.21.148": 1
+    },
+    "tasks": [
+      {
+        "host": "172.31.21.148",
+        "records": 0,
+        "bytes": 6373,
+        "launch": 1795077660086,
+        "finish": 1795077661840
+      },
+      {
+        "host": "172.31.27.158",
+        "records": 867472,
+        "bytes": 11526212,
+        "launch": 1795077660086,
+        "finish": 1795077664097
+      },
+      {
+        "host": "172.31.21.148",
+        "records": 1048576,
+        "bytes": 13421037,
+        "launch": 1795077660079,
+        "finish": 1795077664226
+      },
+      {
+        "host": "172.31.27.158",
+        "records": 1048576,
+        "bytes": 13343219,
+        "launch": 1795077660085,
+        "finish": 1795077664421
+      }
+    ]
+  }
+}

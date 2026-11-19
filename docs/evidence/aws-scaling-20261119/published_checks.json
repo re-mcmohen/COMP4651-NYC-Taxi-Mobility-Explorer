@@ -1,0 +1,125 @@
+{
+  "reference": "bench-20261119T080951798682Z",
+  "checks": [
+    {
+      "dataset_id": "bench-20261119T080951798682Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T081100196877Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T081207794253Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T081318905561Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T081423840322Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T081540412997Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T081645334402Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T081753838384Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T082129857226Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T082240927314Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T082353518106Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T082501075923Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T082622517818Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T082731392197Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T082845688134Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T082954795674Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T083327863769Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T083440802460Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T083549577307Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T083710384293Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T083817666516Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T083927591037Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T084046159043Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    },
+    {
+      "dataset_id": "bench-20261119T084201250991Z",
+      "groups_matched": 73902,
+      "discrepancies": 0
+    }
+  ]
+}
