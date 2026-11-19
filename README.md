@@ -248,6 +248,8 @@ Windows 本地环境的安装、下载、初始化、全月处理、应用与测
 
 四台 EC2 的 1/2/3 worker 续测覆盖输入分片、JDBC 写入并发以及四倍重放。[Spark 扩展实验报告](docs/AWS_SCALING_FOLLOWUP.md)
 
+Spark 参数续测覆盖扫描分区、shuffle、AQE 和 executor 布局，包含 210 次 Spark 阶段测量和 18 次全链路复测。[Spark 参数与并行度结果](docs/SPARK_TUNING_RESULTS.md)
+
 **最新任务归属、slides 前排期、逐页 PPT 和实验交接见 [TEAM_EXECUTION_PLAN.md](TEAM_EXECUTION_PLAN.md)。** 完整项目的技术工作包与实验细节见 [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md)；涉及角色、优先级和日期时，以最新执行计划为准。
 
 - [课程项目指南](docs/reference/Project_Guidelines_2026-1.pdf)：课程要求的来源。

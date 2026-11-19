@@ -1,0 +1,24 @@
+{
+  "formal_screen_trials": 210,
+  "formal_pipeline_trials": 18,
+  "pilot_trials": 4,
+  "confirmed_spark_event_configuration_rows": 232,
+  "archive_size_bytes": 28152836,
+  "sha256": {
+    "environment.json": "109408858de6a295bc260c5222eb9bbfc7cb59c0aaeaaf0c6a00adc7857fa586",
+    "pilot.csv": "fd1fe9d0f6b46e0033fe59bc72fb68a82430a5f09658eb911afaf52642294e24",
+    "pipeline.csv": "6be83ec1a92193c5229da480f2f07e6a2f53d86112654791373c4a18f5c5a97e",
+    "screen-medians.csv": "3995c9ed986ca7a45d12a5825262555d1316967ead4d260e68f6a84702f1146a",
+    "screen.csv": "7ff79fabd79e5174ce6410a2c71a70db908c2ca493816fc9af7f01e4e165c207",
+    "selection.json": "f087b8191e400fc658ed4076f1cc8d66528bb511828b5ad17eee5f48cc869917",
+    "spark-parameters.png": "8b7743ecf1a1a68ee733b1ebc1d75ba1baa99e8b9bf60a54bce9d4b0d486ead6",
+    "spark-pipeline.png": "4f243147a1702432100bd273d3d23f607761a2029a3c882bdaedbd9a7fae418a",
+    "spark-tuning-full.tar.gz": "00248ee93754cc102044b9e7b7f1bc459354de45bc961a8af7b834cc42117cf4",
+    "summary.json": "3f5663f27a2db1e3e98169c517aaeb22e86dbeda5a64e8b0178393e5ea23d369",
+    "verified-configs.json": "66b2b3735ec98705007cca88a36ed0f197ca2874856ade77d808c79ab2342d2a",
+    "vmstat-control.txt": "1850ec05cff87dea43891afc94d458fa3da652bc1ca335958e8118975208c128",
+    "vmstat-worker1.txt": "c3d9308f610073110743c4db5ef57bcb9d4add44184fc28761e70f53ef2bdcab",
+    "vmstat-worker2.txt": "28fb59f3f4311802b4dc43a97de7861e0fa9649303e2818aa96f7dbaa5ca3e51",
+    "vmstat-worker3.txt": "d93985f6ab13ab5147d66d13ef3bd7b06cf57ba13f7120e6588da2f4f9c2661d"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-19",
+  "region": "us-east-1",
+  "availability_zone": "us-east-1d",
+  "instance_type": "t2.medium",
+  "spark_version": "4.0.1",
+  "nodes": [
+    {
+      "role": "control",
+      "hardware_sample": "Linux 7.0.0-1017-aws\nCPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz\nThread(s) per core:                      1\nHypervisor vendor:                       Xen\nMemTotal:        4001292 kB\nMemFree:          251056 kB\n 0  0      0 277648  52716 2433912    0    0     0    20 4660 2572 17  2 81  0  0  0 2026-11-19 09:04:12\n 0  0      0 260644  52716 2435632    0    0     0   327 3455 2020 14  1 85  0  0  0 2026-11-19 09:04:22\n 0  0      0 255188  52716 2437304    0    0     0   699 2866 1643 12  1 86  0  0  0 2026-11-19 09:04:32"
+    },
+    {
+      "role": "worker1",
+      "hardware_sample": "Linux 7.0.0-1017-aws\nCPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz\nThread(s) per core:                      1\nHypervisor vendor:                       Xen\nMemTotal:        4001296 kB\nMemFree:          356432 kB\n 3  0      0 279352  29256 2050784    0    0     0    81 4781 1535 80  2 17  0  0  0 2026-11-19 09:04:12\n 2  0      0 251140  29256 2052184    0    0     0   156 4594 1156 81  1 18  0  0  0 2026-11-19 09:04:22\n 0  0      0 384312  29256 2048584    0    0     0     2 4123  783 78  1 21  0  0  0 2026-11-19 09:04:32"
+    },
+    {
+      "role": "worker2",
+      "hardware_sample": "Linux 7.0.0-1017-aws\nCPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz\nThread(s) per core:                      1\nHypervisor vendor:                       Xen\nMemTotal:        4001304 kB\nMemFree:          639268 kB\n 3  0      0 565320  29512 1969028    0    0     0    21 4852 1594 81  2 18  0  0  0 2026-11-19 09:04:12\n 3  0      0 491480  29512 1971280    0    0     0   208 4467 1012 76  1 23  0  0  0 2026-11-19 09:04:22\n 2  0      0 643120  29512 1967488    0    0     0     6 4720 1181 82  1 17  0  0  0 2026-11-19 09:04:32"
+    },
+    {
+      "role": "worker3",
+      "hardware_sample": "Linux 7.0.0-1017-aws\nCPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz\nThread(s) per core:                      1\nHypervisor vendor:                       Xen\nMemTotal:        4001300 kB\nMemFree:          436680 kB\n 5  0      0 255324  28872 1934732    0    0     0    12 5574 2083 87  3  9  0  0  0 2026-11-19 09:04:12\n 3  0      0 436660  28872 1935244    0    0     0   100 4484  884 85  1 14  0  0  0 2026-11-19 09:04:22\n 0  0      0 435460  28880 1931932    0    0     0   104 4782 1228 83  1 16  0  0  0 2026-11-19 09:04:32"
+    }
+  ],
+  "notes": "The nodes and inputs are the same as the earlier aws-scaling-20261119 experiment. vmstat samples are UTC. CloudWatch CPU credits were not sampled by the benchmark."
+}

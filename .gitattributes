@@ -6,3 +6,4 @@
 # Preserve measured evidence bytes and their SHA-256 across Windows/Linux clones.
 docs/evidence/aws-20261115/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 docs/evidence/aws-scaling-20261119/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/evidence/aws-spark-tuning-20261119/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

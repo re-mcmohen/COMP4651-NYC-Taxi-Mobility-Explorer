@@ -1,0 +1,3714 @@
+[
+  {
+    "trial": "20261119T085226886877Z-1",
+    "app": "20261119T085226886877Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085226886877Z-2",
+    "app": "20261119T085226886877Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085226886877Z-3",
+    "app": "20261119T085226886877Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085226886877Z-4",
+    "app": "20261119T085226886877Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-1",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-2",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-3",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-4",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-5",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-6",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-7",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-8",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-9",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-10",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-11",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-12",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-13",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-14",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-15",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-16",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-17",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-18",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-19",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-20",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-21",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-22",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-23",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-24",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-25",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-26",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-27",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-28",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-29",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-30",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-31",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085352201215Z-32",
+    "app": "20261119T085352201215Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-1",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-2",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-3",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-4",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-5",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-6",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-7",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-8",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-9",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-10",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-11",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-12",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-13",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-14",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-15",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-16",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-17",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-18",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-19",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-20",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-21",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-22",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-23",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-24",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-25",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-26",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-27",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-28",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-29",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-30",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-31",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T085932770558Z-32",
+    "app": "20261119T085932770558Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-1",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-2",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-3",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-4",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-5",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-6",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-7",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-8",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-9",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-10",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-11",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-12",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-13",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-14",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-15",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-16",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-17",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-18",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-19",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-20",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-21",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-22",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-23",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-24",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-25",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-26",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-27",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-28",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-29",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-30",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-31",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090312649847Z-32",
+    "app": "20261119T090312649847Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-1",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-2",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-3",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-4",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-5",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-6",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-7",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-8",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-9",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-10",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-11",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-12",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-13",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-14",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-15",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-16",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-17",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-18",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-19",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-20",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-21",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-22",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-23",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-24",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-25",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-26",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-27",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-28",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-29",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-30",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-31",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T090651678708Z-32",
+    "app": "20261119T090651678708Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-1",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-2",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-3",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-4",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-5",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-6",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-7",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-8",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-9",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-10",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-11",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-12",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-13",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-14",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-15",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-16",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-17",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-18",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-19",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-20",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-21",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-22",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-23",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-24",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-25",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-26",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-27",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-28",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-29",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-30",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-31",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091241083774Z-32",
+    "app": "20261119T091241083774Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-1",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-2",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-3",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-4",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-5",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-6",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-7",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-8",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-9",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-10",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-11",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "6",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-12",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "24",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-13",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-14",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "48",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-15",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-16",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-17",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-18",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "33554432",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-19",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-20",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-21",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "16777216",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-22",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-23",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-24",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-25",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-26",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "2",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-27",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-28",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-29",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-30",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "4194304",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-31",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T091820630998Z-32",
+    "app": "20261119T091820630998Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "8388608",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "12",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T092200481830Z-1",
+    "app": "20261119T092200481830Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092200481830Z-2",
+    "app": "20261119T092200481830Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092304613227Z-1",
+    "app": "20261119T092304613227Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092304613227Z-2",
+    "app": "20261119T092304613227Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092352009498Z-1",
+    "app": "20261119T092352009498Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "1",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T092352009498Z-2",
+    "app": "20261119T092352009498Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "1",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T092451743580Z-1",
+    "app": "20261119T092451743580Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092451743580Z-2",
+    "app": "20261119T092451743580Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092555475623Z-1",
+    "app": "20261119T092555475623Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092555475623Z-2",
+    "app": "20261119T092555475623Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092642953028Z-1",
+    "app": "20261119T092642953028Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "1",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T092642953028Z-2",
+    "app": "20261119T092642953028Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "1",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T092742117168Z-1",
+    "app": "20261119T092742117168Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092742117168Z-2",
+    "app": "20261119T092742117168Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092847513609Z-1",
+    "app": "20261119T092847513609Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092847513609Z-2",
+    "app": "20261119T092847513609Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "2g"
+    }
+  },
+  {
+    "trial": "20261119T092937069735Z-1",
+    "app": "20261119T092937069735Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "1",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T092937069735Z-2",
+    "app": "20261119T092937069735Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "1",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093036137724Z",
+    "app": "20261119T093036137724Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093131399573Z",
+    "app": "20261119T093131399573Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093225476782Z",
+    "app": "20261119T093225476782Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093322224800Z",
+    "app": "20261119T093322224800Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093414668884Z",
+    "app": "20261119T093414668884Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093509115500Z",
+    "app": "20261119T093509115500Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093607069162Z",
+    "app": "20261119T093607069162Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093703888065Z",
+    "app": "20261119T093703888065Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093800226601Z",
+    "app": "20261119T093800226601Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093854998070Z",
+    "app": "20261119T093854998070Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T093951359037Z",
+    "app": "20261119T093951359037Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T094047450336Z",
+    "app": "20261119T094047450336Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T094142975433Z",
+    "app": "20261119T094142975433Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "4",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T094239135852Z",
+    "app": "20261119T094239135852Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T094333494935Z",
+    "app": "20261119T094333494935Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T094426732112Z",
+    "app": "20261119T094426732112Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "false",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "4194304",
+      "spark.cores.max": "6",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T094520813573Z",
+    "app": "20261119T094520813573Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  },
+  {
+    "trial": "20261119T094615885737Z",
+    "app": "20261119T094615885737Z",
+    "config": {
+      "spark.sql.files.maxPartitionBytes": "134217728",
+      "spark.sql.files.openCostInBytes": "4194304",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.adaptive.enabled": "false",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.parallelismFirst": "true",
+      "spark.sql.adaptive.advisoryPartitionSizeInBytes": "67108864",
+      "spark.cores.max": "4",
+      "spark.executor.cores": "2",
+      "spark.executor.memory": "1g"
+    }
+  }
+]
