@@ -1,5 +1,6 @@
 {
   "archive_sha256": "1bc0ec8cd143ac385bc24af35a86deccda14cf1623f8d9876eef4873dd6e5412",
+  "original_readme_sha256": "efda23f4f8299db811f92e620c7c57cd9e199d22d9af305c870ecd630beaf5a9",
   "formal_trials": 6,
   "excluded_successful_warmups": 2,
   "query_measurements": 240,
@@ -27,7 +28,7 @@
     "query_runs.csv": "487ec057ece7a06b9c0c29c60e56488283cb06f05a2932c84f7f7bc11b3ff060",
     "query_summary.json": "0e9dec77ca5640d8b6abbb86c8662e0bc80ae3a3e2510df09fd612046c7c6a38",
     "query_summary.md": "dcf214010077d1ae9a0051f5950136ee86a1aee26d5fb438cf8f12966c9cd12d",
-    "README.md": "efda23f4f8299db811f92e620c7c57cd9e199d22d9af305c870ecd630beaf5a9",
+    "README.md": "4e9ee411a796c2b5c47fb00b206a84770bcdc9bcdeca8517ae084537ddeeadd6",
     "trials/20261115T072355887151Z/config.json": "141c71e04c55562343d3ee8e20a261053d3a93c9729315fb33802eaa2e640e8c",
     "trials/20261115T072355887151Z/pipeline.json": "9bde0e328d52cc37a6c9c2a258bb6863f689bb1cf7cf6e00b57ca27a6cacb036",
     "trials/20261115T072355887151Z/worker_evidence.json": "cb73d5908e31d5083e8f4e31c84dfb4782849bb6cf54bc5dbd62d39a91eeb653",

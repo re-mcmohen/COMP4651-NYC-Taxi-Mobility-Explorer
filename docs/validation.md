@@ -1,55 +1,39 @@
-# 本地验证记录
+# Windows validation and benchmarks
 
-> 2026-11-15 补充：三台 EC2 的部署、6 次正式节点扩展测量、240 条云端查询及云端应用验收均已完成，见 [AWS 实验结果](AWS_EXPERIMENT_RESULTS.md)。以下仍是原 11 月 14 日的 Windows 本地记录，不将两种环境的数字混合。
+These measurements were collected on 2026-11-14 on Windows 11 with Spark `local[2]`. See the [local environment](environment.md) for versions and timing definitions. The [EC2 results](AWS_EXPERIMENT_RESULTS.md) come from a separate deployment.
 
-验证日期：2026-11-14（UTC+8）。这是 Windows 本地模式的实际执行记录，EC2、多机和容器运行仍需在目标环境验证。
+## Full-month run
 
-## 数据与完整链路
+January 2024 Yellow Taxi data contained **2,964,624** rows. The published batch, `yellow-2024-01-full`, held **2,870,059** accepted trips and **73,902** date/hour/zone aggregates. The 94,565 rejections comprised 870 invalid durations, 18 pickups outside the target month, 59,613 invalid distances, and 34,064 invalid fares. No rows were rejected for missing times.
 
-- 官方 January 2024 Yellow Taxi 原始 Parquet：**2,964,624** 条输入；SHA-256 在 `data/manifest.json`。
-- Spark 全月批次 `yellow-2024-01-full`：**2,870,059** 条有效行程，**94,565** 条拒绝，**73,902** 个日期/小时/区域聚合。
-- 互斥拒绝原因：非法时长 870、目标月之外 18、非法距离 59,613、非法车费 34,064；时间缺失为 0。
-- 原始输入和清洗/聚合 Parquet、JDBC staging、数据库事务发布均真实执行；数据库在发布前独立核对每组计数与距离/金额之和。
-- 区域 lookup 265 项，263 个有效地图边界；读 `.prj` 识别 EPSG:2263，由 PostGIS 转为 EPSG:4326。保留没有几何或没有映射的区域 ID。
-- 全月未匹配地图行程 **10,329**；地图内 **2,859,730**；合计等于全体有效行程。
-- 全月平均距离约 **3.7331 miles**，平均基础车费约 **18.4956 USD**。工作日 23 天、周末 8 天，分母包括零行程日期。
+The run wrote cleaned and aggregated Parquet, loaded staging tables over JDBC, and reconciled grouped counts and distance and fare sums before publishing. The zone lookup had 265 entries, with 263 valid map boundaries. PostGIS transformed the boundaries from EPSG:2263 to EPSG:4326. There were 2,859,730 mapped pickups and 10,329 unmapped pickups. Their sum matches the accepted trip count. Mean trip distance was 3.7331 miles and mean base fare was USD 18.4956. January had 23 weekdays and eight weekend days, all included in the respective daily denominators.
 
-原始成功批次日志：`results/pipeline/73913603-765b-40cd-a679-9406ccaba0e2/run.json`。该单次全月执行从 Spark 启动至校验发布约 40.59 秒；它不是三次重复的稳定性能结论。
+The successful full-month run took 40.59 s from Spark startup through publication. Its local record is `results/pipeline/73913603-765b-40cd-a679-9406ccaba0e2/run.json`. This was a single run.
 
-## 自动与浏览器验收
+## Tests and dashboard checks
 
-`scripts/taxi.ps1 test`：**9 passed**。测试包含：
+`scripts/taxi.ps1 test` passed all nine tests in the recorded run. Coverage includes month boundaries, cross-month dropoffs, invalid fields, unknown zones, unchanged duplicate-looking rows, deterministic samples, weighted means, detail-versus-aggregate queries, geospatial units and inclusion, and reruns after failed staging validation. A Streamlit AppTest used the running database to check zone comparison and nearby searches.
 
-1. 月首/月末、跨月下车、无效时间、NaN/Infinity、负值、零车费、未知区域和相同字段记录的处理。
-2. 嵌套哈希样本与重分区后的可复现性、必需字段检查、聚合总计和加权均值。
-3. 全月与选择性窗口下，明细 GROUP BY 和预聚合 SUM 的计数/数值一致性。
-4. 地图区域与 unknown 合计、零行程自然日分母、空均值。
-5. Times Square/JFK 的 0.5/2/5 km 包含关系、已知区域、坐标范围、米制语义和空匹配。
-6. 两次事务发布不重复计数；错误 staging 校验失败时旧成功版本仍然存在。
-7. 连接真实数据库的 Streamlit AppTest，切换地点和区域比较无异常。
+We also checked all four tabs in a browser. The dashboard uses an inline blank basemap, so the taxi-zone layer can render without fetching map tiles. With the full month selected, a 2 km search at Times Square returned 24 complete zones and 1,694,063 pickups across those zones.
 
-此外已在真实浏览器中检查四个页签：全月指标、区域地图、时间图、两区域比较、附近区域和性能结果。修复了主题文字对比度与 Streamlit 对字典地图样式的前端兼容问题，地图最终使用内嵌 data URI 空白底图，不请求在线地图瓦片。Times Square 2 km 的界面结果为 24 个完整区域、1,694,063 次区域级上车（全月筛选）。
+## Batch and SQL timings
 
-## 性能证据
+The final run used three prepared nested samples and three new Spark processes per size.
 
-正式入口物化了三个嵌套原始样本：**97,866 / 489,138 / 978,281** 条输入；对应 **94,876 / 473,880 / 947,427** 条有效行程。每个规模分别启动新 Spark 进程三次。SQL 在最大样本上测三种时间范围及全区域/固定区域条件，每种实现预热 3 次、测量 20 次，先核对结果再计时，并保存完整返回行数、查询顺序、p50/p95 和 EXPLAIN。
-
-`results/20261114T100626Z/` 是首轮功能与测量验证；期间有界面启动/开发活动。**最终测量在 `results/20261114T101820Z/`**，应用的 Measured performance 可选择查看，目录含精确环境和 source hash。最终轮次停止了 dashboard 流量，9 次 ETL 与 240 条计时 SQL 全部完成且结果一致。关闭应用流量不等于控制了整个工作站或数据库冷缓存；这些实验仍受操作系统和后台进程影响。
-
-| 实际输入行数 | 有效行程数 | 清洗/聚合中位数（3 次） |
-| --- | --- | --- |
+| Input rows | Accepted trips | Median cleaning and aggregation |
+| ---: | ---: | ---: |
 | 97,866 | 94,876 | 3.754 s |
 | 489,138 | 473,880 | 4.268 s |
 | 978,281 | 947,427 | 4.962 s |
 
-最大样本、全区域 SQL 的明细/预聚合 p50：单日单小时 0.772/0.361 ms，单日 11.106/1.643 ms，整个样本日期范围 696.995/49.724 ms。最后一项约 14.0 倍，是这份样本及 warm 数据库条件下的结果，不能外推为全月或 EC2 集群的固定加速比。预聚合需要额外存储、写入和刷新；所有批次的表大小见 `dataset.json`，不将其冒充单一样本的存储成本。
+On the largest sample, the benchmark timed detail and pre-aggregated queries for three time windows across all zones and a fixed zone. Each case ran three warm-ups and 20 timed repetitions per implementation. All 240 timed results passed equivalence checks.
 
-所有原始测量保留在 `results/`，不纳入 Git 默认提交。关于最终轮次及中位数，见同目录 `summary.md`、`summary.json`、`etl_runs.csv`、`query_runs.csv` 和 `figures/`。供团队共享的轻量副本见 [实验快照](evidence/local-20261114/README.md)，包含真实测量 CSV、配置、来源和图表，不含数据库或原始行程文件。数百个区域上的空间功能测试不用于声称 GiST 索引必然加速。
+| All-zone query window | Detail p50 (ms) | Pre-aggregated p50 (ms) |
+| --- | ---: | ---: |
+| One hour | 0.772 | 0.361 |
+| One day | 11.106 | 1.643 |
+| Full sample date range | 696.995 | 49.724 |
 
-## 尚待执行
+The full-window latency ratio was 14.0× with a naturally warmed database. The dashboard was stopped for this run, while other workstation activity was uncontrolled. Pre-aggregation adds a table to write, store, and refresh. The spatial checks verify which zones a query returns. They do not measure GiST speedup.
 
-- 原根目录单机 Compose/overlay 路径尚未单独执行；三台 EC2 使用 `deploy/aws/compose.yaml` 的镜像构建、共享存储和多 worker 作业已完成。
-- 跨可用区、大规模节点扩展、故障恢复和实际成本测量仍未执行。
-- 团队交叉验收、PPT/报告/录屏、组员接受 GitHub 协作者邀请和课程提交。
-
-可运行实现及私有 GitHub 源码仓库已交付；以上其余事项不冒充已完成。完整运行产物保留在本地项目目录，仓库只共享源码与选定的轻量证据。
+The final run is `results/20261114T101820Z/`. The earlier `results/20261114T100626Z/` round was collected during dashboard development. The [shared snapshot](evidence/local-20261114/README.md) contains the final CSVs, configuration, provenance, and figures. The local directory additionally contains the query plans and per-run logs.

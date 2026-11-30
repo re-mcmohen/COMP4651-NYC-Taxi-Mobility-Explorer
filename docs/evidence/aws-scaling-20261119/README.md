@@ -1,12 +1,10 @@
-# EC2 扩展实验原始记录
+# EC2 scaling trial records
 
-本目录保存 2026-11-19 四台 EC2 的 Spark 扩展实验记录。实验条件、结果解读和复测方法见[报告](../../AWS_SCALING_FOLLOWUP.md)。
+These records cover the four-host Spark experiment on 2026-11-19. The [results page](../../AWS_SCALING_FOLLOWUP.md) describes the workloads and how to rerun them.
 
-- [逐次计时](runs.csv)记录 36 次正式测量及 1 次预热。
-- [分组统计](summary.json)保存各项中位数、最小值与最大值。[结果图](scaling.png)
-- [输入清单](inputs.json)记录原文件和分片的大小、行数与 SHA-256。[输入准备计时](preparation_repeats.json)
-- [PostgreSQL 交叉核对](published_checks.json)保存 24 个全月批次相对当日双 worker 原始格式基线的分组比对。
-- `trials/` 保存每次配置、数据质量与分阶段耗时，以及实际 Spark 执行主机和扫描任务记录。
-- [主机配置](environment.json)和 `vmstat-*.txt` 记录实验环境与系统采样。[校验清单](provenance.json)
-
-[完整 Spark 事件及作业日志](scaling-full.tar.gz)的 SHA-256 已与 control 生成的值比对。
+- [runs.csv](runs.csv) contains 36 timed trials and one warm-up. [summary.json](summary.json) and [scaling.png](scaling.png) show medians and min–max ranges.
+- [inputs.json](inputs.json) lists sizes, row counts, and checksums for the original and sharded inputs. [preparation_repeats.json](preparation_repeats.json) records preparation times.
+- [published_checks.json](published_checks.json) compares the hourly zone groups of all 24 full-pipeline batches against the same-day two-worker baseline.
+- `trials/` contains per-run configuration, pipeline timings and data checks, and Spark task-host and scan records.
+- [environment.json](environment.json) and `vmstat-*.txt` record host settings and system samples.
+- [scaling-full.tar.gz](scaling-full.tar.gz) contains the original Spark events and job logs. Its checksum was checked against the archive on the control host. [Checksums](provenance.json)

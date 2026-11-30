@@ -1,22 +1,22 @@
-# Local measurement snapshot — 2026-11-14
+# Windows benchmark records
 
-This is a small team-shareable copy of the actual `results/20261114T101820Z/` run. Full raw data, database files, portable dependencies, per-run ETL logs and other runtime artifacts remain in the local project directory and are not committed.
+These files come from the final Windows run, `results/20261114T101820Z/`. See the [validation notes](../../validation.md) and [environment](../../environment.md) for the workload, versions, and timing boundaries.
 
-- `etl_runs.csv`: three fresh Spark processes at each of three prepared input sizes (nine measurements).
-- `query_runs.csv`: detail/aggregate pairs at three time scopes × all/fixed zones × 20 repetitions × two implementations (240 measurements), with correctness and complete result-fetch time.
-- `config.json`: actual version, resource, source hash, cache and measurement configuration.
-- `dataset.json`: measured sample, source checksums and published batch provenance; source/output paths are displayed relative to the project for portability.
-- `data_manifest.json`, `sample_manifests/`: original public inputs and deterministic nested sample provenance.
-- `spatial_checks.json`: actual zone IDs for two places × three radii.
-- `summary.md` and `figures/`: numeric query summary and readable measured result charts.
-- `provenance.json`: hashes of copied original result files and notes about path normalization. CSV measurements and figure bytes are copied unchanged.
+| File | Contents |
+| --- | --- |
+| [etl_runs.csv](etl_runs.csv) | Nine ETL runs, with three new Spark processes at each of three input sizes |
+| [query_runs.csv](query_runs.csv) | 240 timed SQL runs across three time windows, two zone filters, and two implementations, with correctness checks |
+| [config.json](config.json) | Software versions, Spark settings, source hash, and database cache conditions |
+| [dataset.json](dataset.json) | Measured sample, source checksums, and published batch metadata |
+| [data_manifest.json](data_manifest.json), [sample_manifests/](sample_manifests/) | TLC input files and deterministic sample metadata |
+| [spatial_checks.json](spatial_checks.json) | Zone IDs returned for two places at three radii |
+| [summary.md](summary.md) | SQL p50 and p95 by time window and zone filter |
+| [provenance.json](provenance.json) | Original checksums and path substitutions |
 
-Input sizes: 97,866 / 489,138 / 978,281 rows, with 94,876 / 473,880 / 947,427 accepted trips. Spark runs in `local[2]` mode. The dashboard was stopped during the final run; background OS activity on the shared workstation was uncontrolled. SQL measurements are warm-cache and bypass the application cache. They are not EC2, distributed scaling or cold-cache measurements.
+The samples contain 97,866, 489,138, and 978,281 input rows, with 94,876, 473,880, and 947,427 accepted trips. Spark ran in `local[2]` mode. The dashboard was stopped during timing, while the workstation's background activity was uncontrolled. SQL used naturally warmed database caches and bypassed the dashboard cache.
 
-![Spark batch measurements](figures/etl_scaling.png)
+![Median Spark stage times by input size](figures/etl_scaling.png)
 
-![Query latency comparison](figures/query_latency.png)
+![SQL latency by time window and zone filter](figures/query_latency.png)
 
-Cleaning/aggregation timings include input I/O and quality checks; preparation, JVM startup, output writes and publication are separated in the CSV. The maximum-sample whole-window query measured about 697.0 ms detail vs 49.7 ms pre-aggregate p50; do not generalize this ratio to other inputs or deployments. Small-sample p95 is descriptive. Pre-aggregation also incurs storage/write/refresh costs.
-
-Source hashes in the original measurement config describe that execution, before later documentation and figure-style changes. The current source and figure generator are versioned by Git; this snapshot is historical evidence, not a fresh measurement of every subsequent commit.
+The whole-window, all-zone query on the largest sample had a p50 of 697.0 ms from detail rows and 49.7 ms from hourly aggregates. The group-specific source hashes refer to the code used for these runs. The full local result directory also contains the query plans and ETL logs.

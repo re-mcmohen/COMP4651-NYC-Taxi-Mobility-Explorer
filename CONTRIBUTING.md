@@ -1,6 +1,6 @@
-# Team collaboration
+# Contributing
 
-Repository: [COMP4651-NYC-Taxi-Mobility-Explorer](https://github.com/re-mcmohen/COMP4651-NYC-Taxi-Mobility-Explorer). This is a private repository owned by `re-mcmohen`. Members need to accept a collaborator invitation before cloning or pushing. Sharing the repository URL alone does not grant access.
+Accept the collaborator invitation for the [team repository](https://github.com/re-mcmohen/COMP4651-NYC-Taxi-Mobility-Explorer) before cloning or pushing.
 
 ## Get started
 
@@ -28,7 +28,7 @@ git commit -m "Describe the change"
 git push -u origin feature/short-description
 ```
 
-Open a Pull Request into `main` and describe the change, relevant validation and any data/metric differences. Ask a teammate to review before merging. This is the recommended team workflow; branch protection has not been enabled. Avoid force-pushing shared branches.
+Open a Pull Request into `main` and describe the change, relevant validation and any data/metric differences. Ask a teammate to review before merging. Use a fast-forward pull on `main` and avoid force-pushing shared branches.
 
 ## What belongs in Git
 
@@ -36,4 +36,4 @@ Open a Pull Request into `main` and describe the change, relevant validation and
 - Small, reviewed measurement evidence in `docs/evidence/`, with dataset, environment and measurement limits recorded.
 - Never credentials, `.env`, raw/processed trip data, database files, portable runtimes, virtual environments, caches or whole log/result directories. These remain inside each member's project checkout and are ignored.
 
-The first measured local evidence is [here](docs/evidence/local-20261114/README.md). Full runtime instructions and file locations are in [the runbook](docs/runbook.md). Record new experiments separately; do not overwrite historical evidence or describe local execution as an EC2/multi-host result.
+See the [Windows runbook](docs/runbook.md) for the runtime and the [local snapshot](docs/evidence/local-20261114/README.md) for an example of experiment records. Give each new experiment its own directory and identify the environment where it ran.

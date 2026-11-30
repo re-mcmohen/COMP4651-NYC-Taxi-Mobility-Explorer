@@ -1,8 +1,8 @@
-# EC2 deployment preparation
+# Linux and EC2 deployment
 
-For the AWS Academy three-host experiment, follow the [step-by-step guide](AWS_ACADEMY_EXPERIMENT_GUIDE.md). It includes a separate host-network Compose file, shared NFS setup, and a 1/2-worker measurement collector. These cloud instructions are not proof of a completed deployment.
+For the tested three-host EC2 setup, follow the [AWS Academy guide](AWS_ACADEMY_EXPERIMENT_GUIDE.md). It uses `deploy/aws/compose.yaml`, a shared NFS mount, and a benchmark for one and two workers. See the [results](AWS_EXPERIMENT_RESULTS.md) from the 2026-11-15 run on Ubuntu 24.04.
 
-The three-host path in `deploy/aws/compose.yaml` was executed on three Ubuntu 24.04 EC2 instances on 2026-11-15. See [measured results and evidence](AWS_EXPERIMENT_RESULTS.md). The original single-host Compose/overlay examples below remain separate configuration paths, not newly verified by the three-host experiment. Windows local measurements remain distinct from the EC2 scaling measurements.
+The root Compose files provide separate single-host configurations. The three-host experiment used only the AWS Compose file.
 
 ## Same application on one Linux EC2 instance
 
@@ -21,7 +21,7 @@ docker compose --profile tools run --rm etl python -m pytest -q
 docker compose --profile tools run --rm etl python -m benchmarks.run_all
 ```
 
-The app and database bind to localhost. Access the app with an SSH tunnel (`ssh -L 8501:127.0.0.1:8501 ...`) and open `http://localhost:8501`. These are deployment instructions, not evidence that an EC2 instance has already been provisioned.
+The app and database bind to localhost. Access the app with an SSH tunnel (`ssh -L 8501:127.0.0.1:8501 ...`) and open `http://localhost:8501`.
 
 ## One-host standalone Spark test
 

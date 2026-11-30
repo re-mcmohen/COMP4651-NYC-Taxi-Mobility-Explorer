@@ -1,4 +1,4 @@
-# Implementation design
+# Architecture
 
 ```mermaid
 flowchart LR
@@ -16,7 +16,7 @@ flowchart LR
   Bench --> Results[CSV / plans / figures / configuration]
 ```
 
-The batch pipeline uses Spark DataFrame / SQL expressions without Python UDFs, and never collects all trip records on the driver. Only the small rejection summary and metadata are collected. Raw samples retain duplicates, and use a seeded, original-field xxhash64 modulo threshold so smaller samples are nested in larger samples. The benchmark materializes samples before timing to avoid reading the full original source at every scale.
+The pipeline uses Spark DataFrame and SQL expressions. The driver collects the small rejection summary and metadata. Samples preserve duplicate rows and use a seeded threshold on the original fields' xxhash64 values, so smaller samples are subsets of larger ones. The benchmark writes each sample before timing so Spark reads only the files for that size.
 
 Each pipeline run owns unique staging tables, versioned Parquet paths and a pipeline_runs record. A PostgreSQL session advisory lock excludes concurrent publishers of the same dataset. Spark JDBC writes use bounded partitions, transactions and batch inserts. Speculative execution is disabled and task failure retries are limited; on any failed write the run aborts and never publishes its staging data.
 

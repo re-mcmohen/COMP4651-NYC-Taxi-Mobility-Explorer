@@ -1,10 +1,10 @@
-# Spark 参数实验原始证据
+# Spark tuning trial records
 
-实验日期为 2026-11-19，使用同一组四台 EC2。说明、结果及复测入口见[报告](../../SPARK_TUNING_RESULTS.md)。
+We collected these files on four EC2 hosts on 2026-11-19. See [the tuning results](../../SPARK_TUNING_RESULTS.md) for the workloads, measured differences, and reproduction commands.
 
-- [Spark 阶段正式测量](screen.csv)包含 210 次筛选、实际任务数和各阶段计时。[筛选中位数](screen-medians.csv)
-- [端到端正式测量](pipeline.csv)包含 18 次完整流水线启动至发布、Spark 任务数和阶段拆解。[候选选择记录](selection.json)
-- [预跑](pilot.csv)保留四次试测。[汇总 JSON](summary.json)按配置保存中位数及范围。
-- [生效的 Spark 参数](verified-configs.json)从 JVM 环境和 Spark SQL 执行事件核对。[完整原始事件、生产流水线报告与日志](spark-tuning-full.tar.gz)
-- [主机配置](environment.json)与 `vmstat-*.txt` 保留运行环境和系统采样。[文件校验](provenance.json)
-- [Spark 配置热图](spark-parameters.png)与[端到端对照图](spark-pipeline.png)可用于课程报告。
+- [screen.csv](screen.csv) contains 210 timed Spark screening runs, with task counts and phase timings. [Screening medians](screen-medians.csv)
+- [pipeline.csv](pipeline.csv) contains 18 timed runs from startup to publication, with task counts and phase timings. [Candidate selection](selection.json)
+- [pilot.csv](pilot.csv) records four pilot runs. [summary.json](summary.json) gives medians and ranges by configuration.
+- [verified-configs.json](verified-configs.json) records settings as checked against JVM environment and Spark SQL events. [Original events, pipeline reports, and logs](spark-tuning-full.tar.gz)
+- [environment.json](environment.json) and `vmstat-*.txt` record host settings and system samples. [Checksums](provenance.json)
+- [Spark parameter timings](spark-parameters.png) and [end-to-end timings](spark-pipeline.png) summarize the two sets of measurements.
